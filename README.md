@@ -3,6 +3,10 @@
 为《SteamWorld Dig 2》(SteamPC 版) 添加完整简体中文翻译的非官方粉丝汉化补丁。
 全部游戏文本（主线、支线、对话、物品、成就提示等）均已翻译，并内置了重新渲染的 CJK 位图字体，无需任何系统字体或额外依赖。
 
+## 下载
+
+📥 **[前往 Releases 页面下载最新版](https://github.com/riskers/steamworld-dig2-zh-hans-patch/releases/latest)** —— 下载 zip，解压后双击安装脚本即可。
+
 ## 截图
 
 | 主菜单 | 存档界面 |
