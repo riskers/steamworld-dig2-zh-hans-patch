@@ -1,0 +1,1058 @@
+string	english (円,원,$,£,€,zł)	comment. Include all currency characters here to get them included in used_chars.txt, because they're retrieved automatically from the 3DS eShop.
+next	下一步	
+done	完成	
+back	返回	
+yes	是	
+no	否	
+ok	确定	
+skip	跳过	*DEMO*
+skip_confirm	确认跳过	
+yay	耶！	"A in ""horray!"""
+continue	继续	*DEMO*
+options_yes_thanks	好啊，说来听听！	Answer to a question regarding if the player wants a tutorial.
+options_no_thanks	不用了，我挺好。	Answer to a question regarding if the player wants a tutorial.
+options_no_advanced	不用{format bold}（高级）	
+options_explain	解释一下？	
+press_up_to_talk	对话	To talk to
+press_up_to_sell	出售	To trecieve cash for goods
+press_up_to_use	使用	To interact with *DEMO*
+press_up_to_use_door	进门	
+press_up_to_use_ladder	爬梯子	
+press_up_to_use_workbench	使用工作台	A station that let the player modify it's items
+press_up_to_light	点亮	To light a burning lamp
+press_up_to_read	阅读	
+press_up_to_el_machino	进入埃尔马奇诺	El Machino is a town. Should not be translated.
+press_up_to_archaea	进入阿凯亚矿洞	Archaea is the name for the top area of the mine, should not translate
+upgrade_cog	{image cogs_down} 升级齿轮	A cog (gear) that can be inserted into the equipment to give new abilities. *DEMO*
+gain_xp	{format exp_text}%1% 经验值{format reset}	DO NOT TRANSLATE
+gain_gold	{format gold_text}$%1%{format reset}{image money_small_down}	Do not translate
+pickup_resource	{image %1%} %2% $%3%{image money_small_down}	Do not translate
+need_light	需要光照……	The players lightsource has gone out. This message is showed on screen to remind the player that the light need to be replenished
+need_water	需要水……	The players water has run out. This message is showed on screen to remind the player that water need to be replenished
+view_inventory	查看资源	
+unassigned	未分配	
+notification_saving	正在保存游戏……	Screen prompt telling the player that the game is saving. *DEMO*
+notification_saving_failed	{color 1,0,0,1}保存游戏失败！	 Screen prompt shown if saving of game for some reason failed. Normally not encountered.
+notification_saving_settings	正在保存设置……	 *DEMO* Screen prompt telling the player that the settings are being saved.
+notification_saving_settings_failed	{color 1,0,0,1}保存设置失败！	 Screen prompt shown if saving settings failed. Normally not encountered.
+difficulty_easy	简单	
+difficulty_normal	普通	
+carson_buy	请给我一个{image cogs_small}升级齿轮！	 See Upgrade Cog
+carson_dontbuy	现在不用。	 Decline option to interact
+blueprint_buy	我要了！	 As in buy with money
+blueprint_dontbuy	以后再说……	" As in leave the shop. The vendor is standing outside, so ""get out"" is not an analogue"
+workbench_choice_upgrades	升级 {image money_small}	Headline for GUI
+workbench_choice_cogs	齿轮 {image cogs_small}	"Cog, Gear. Is direct reference to ""Upgrade Cog"""
+workbench_choice_tutorial	给我讲讲齿轮……	
+workbench_choice_cancel	取消	
+options_markers_yes	我想我会需要这些。	
+options_markers_no	我不需要这些{format bold}（高级）	
+options_markers_explain	它们是怎么用的？	
+carson_ask_yes	听我给你讲讲……	
+carson_ask_yes2	那好吧……	
+carson_ask_no	以后再说。	
+rocketeer_ask_yes	怎么说？	
+rocketeer_ask_no	最好赶紧回下面去！	Into the mine.
+distillery_ask_yes	芬恩，我觉得我们非去不可。	 About entering the final battle room
+distillery_ask_no	还不是时候。	 About entering the final battle room
+teleport_ask_yes	芬恩，我必须去。	 About entering Vectron
+teleport_ask_no	再等我一下……	 About entering Vectron
+level_west_desert	西部沙漠	
+level_east_desert	疾风平原	
+level_el_machino	埃尔马奇诺	Do not translate
+level_archaea	阿凯亚	Do not translate
+level_yarrow	亚罗	Do not translate, An underground mushroom forest full of dangers and acid lakes.'
+level_fire_temple	毁灭者神殿	
+level_temple_of_guidance	指引神殿	*DEMO*
+level_hub	绿洲	
+level_hubtube	下水管道	
+level_distillery	反应堆	Like in neuclear reactor
+level_vectron	维克特隆	Do not translate
+level_hell	试炼	
+level_archaea_cave_pressurebomb	爆破者采矿站	*Tool 2* Burster as in Burst or explode/erupt. The player gets a preasure bomb upgrade here
+level_archaea_cave_jackhammer	石匠采矿站	*Tool 3* The player get a powered fist that can break brick here
+level_hub_cave_grapplinghook	罗西的仓库	*Tool 4* Rosie is the leader of the Shiners, a troglodytic subterranian breed of humans.
+level_temple_cave_hookjump	洞穴探险家采矿站	*Tool 5*
+level_fire_temple_cave_flamer	燃烧者采矿站	Cave where you face The Great Prophet and find the Fire Pickaxe.
+level_fire_temple_cave_treasure_chamber	罗纳德的藏宝室	
+level_archaea_cave_unclimbable	补丁墙石窟	Patch; as in patching a hole.
+level_archaea_cave_runjump	跑跳岔口	
+level_archaea_cave_fallblock_puzzle	滴答爆裂室	Bomb reference
+level_archaea_cave_ladders	创世纪梯道	
+level_archaea_cave_runfallblock	碎石夹道	"Gauntlet , as in ""running a gauntlet""."
+level_archaea_cave_snakestone	裂岩洼地	The puzzles in this cave is based on a type of cracked rock-tile.
+level_archaea_cave_snakestone_blocks	塌方墓窟	
+level_archaea_cave_trilobite_puzzle	三叶虫崖	Bluff here refers to cliff
+level_archaea_cave_cactus	仙人掌全景	High cliffs and cacti part of the world!
+level_archaea_cave_sinkstone_stickybomb	滴答虚空	Ticker, as in clock, as in timer, as in timed bomb
+level_archaea_cave_vectron_entrance	神秘洞穴	
+level_fire_temple_cave_crusher	炙烤嬉闹	
+level_fire_temple_cave_lavachase	恶魔的窝	
+level_fire_temple_cave_batcave	蝙蝠洞	
+level_fire_temple_cave_armor	太阳军械库	
+level_fire_temple_cave_spikeconveyor	尖刺与传送带	
+level_fire_temple_cave_lava_shooters	岩浆喷射口	
+level_fire_temple_cave_hell_carts	矿车狂乱	
+level_fire_temple_cave_generator	厄运装置	
+level_fire_temple_cave_generator2	毁灭装置	
+level_fire_temple_cave_golem	阴森洼地	
+level_fire_temple_floor_is_lava	地板是岩浆	
+level_fire_temple_cave_boxes	地狱木箱	
+level_yarrow_cave_water	游啊游啊摇	
+level_yarrow_cave_gauntlet	漏水小屋	
+level_yarrow_cave_steampack_slayer	飞行员采矿站	
+level_yarrow_cave_generator	灾难装置	
+level_yarrow_cave_cliffhanger	大杂烩悬廊	
+level_yarrow_cave_mushimushiroom	虫虫温馨窝	
+level_yarrow_cave_bats	伏击蜂巢	
+level_yarrow_cave_run	青柠回环	
+level_yarrow_cave_snakestone	裂岩洼地·续	"This name is referring to the previous name """"Rupture Rock Hollow"""" as this level is sort of a sequel."""
+level_west_desert_cave_cart_puzzle	顽固矿车	
+level_east_desert_cave_runfallblock	落石	
+level_east_desert_cave_hell_end	试炼终点	
+level_east_desert_cave_hell_crushers	碾压者试炼	
+level_east_desert_cave_hell_acoknights	教徒骑士试炼	
+level_east_desert_cave_hell_vectron	逃脱试炼	
+level_east_desert_cave_hell_rockets	火箭试炼	
+level_east_desert_cave_hell_bedrock	按钮试炼	
+level_east_desert_cave_hell_skillness	技巧试炼	
+east_desert_cave_hell_lava_flight	飞行试炼	
+level_temple_cave_arrowtraps	箭矢之室	
+level_temple_cave_pushthecarts	轮盘之室	
+level_temple_cave_fallblock_mega	碾压之室	
+level_temple_cave_maze	密室	
+level_temple_cave_generator	浩劫装置	
+level_hub_cave_hubtube	淤泥河湾	
+level_vectron_cave_generator	维克特隆发生器	DO NOT TRANSLATE, NOT USED
+talk_continue_prompt	继续	
+talk_confirm_prompt	确认	
+talk_cancel_prompt	取消	
+indicator_move	向东走	Screen prompt that tell you to go right
+indicator_move_02	你的另一个东边	Screen prompt that tell you to go right if you go left
+indicator_wall_jump	蹬墙跳	
+indicator_jump	跳跃	
+indicator_attack	挖掘	With a pickaxe *DEMO*
+indicator_attack_down	向下挖	
+indicator_run	（按住）奔跑	instructions to hold the run button *DEMO*
+indicator_talk_to_buddy	和芬恩说话	Fen is Dorothys Companion that can give hints and sassy comments.
+indicator_run_jump	助跑跳	Make a running jump *DEMO*
+indicator_pressurebomb	投掷压力炸弹	
+indicator_direction_pressurebomb	投掷压力炸弹	
+indicator_jackhammer	（按住）使用风钻	
+indicator_hook	（按住）使用抓钩	 added (Hold)
+indicator_hook_up	（按住）使用抓钩	 added (Hold)
+indicator_steampack	（按住）使用喷射引擎	
+indicator_pressurebomb_launcher	（按住）使用发射器	
+ui_conversation_name_separator	：	Separator between name of character and the text they're saying. No additional spaces added.
+ui_conversation_ellipsis_start	……	Added at the start of text that continues from a previous page. No additional spaces added.
+ui_conversation_ellipsis_end	……	Added at the end of text that will continue on the next page. No additional spaces added.
+character_player	多萝西	Do not translate, main character. *DEMO*
+character_player_buddy	芬恩	"Fen is reference to ""Fenlights"", a supernatural folklore being that lured people into the woods. The ""Fen"" name should not be translated and should be translated in the conversation part of the document."
+character_fen_sprite	精灵	This is the nomination Fen get before she is named in the game. Sprite as in spirit.
+character_ore_vendor	巴纳克尔·琼斯	Translate if possible, look like a crab
+character_mechanic	龟桶	Translate if possible,
+character_mayor_01	米克·扬克镇长	Translate title only
+character_rocketeer	谢尔曼教授	Translate title only The professor is a She
+character_inhabitant_01	扬克大妈	Translate title only (Ma mama, mother)
+character_inhabitant_02	佩妮·凯特尔博特姆	Translate if possible
+character_old_salesbot_01	商人卡森	Translate title only
+character_blueprint_vendor_01	戴维·比滕伯勒	Translate if possible, This is a refference to famous nature film maker David Attenbourough
+character_blueprint_vendor_02	克利福德·海森堡	Do not translate
+character_blueprint_vendor_03	泰·努扎克	Do not translate
+character_yonker_01	泽布伦·扬克	Do not translate
+character_yonker_02	卢克·扬克	Do not translate
+character_yonker_03	乔什·扬克	Do not translate
+character_climber_01	博特利夫人	Translate title only
+character_worshipper	教徒	*DEMO*
+character_guard_archaea	科拉尔·阿姆斯特朗	Do not translate
+character_fen_prison	指引之光	"Is connected to ""Temple of Guidance"" *DEMO*"
+character_rosie	罗西	Rosie is the only articulate shiner to our knowlage. Leader of their ilk and a rather hefty at that. Do not translate.
+character_hub_guard	施维夫蒂·肖恩	Translate if possible
+character_floaty	克利奥·约翰逊	Do not translate
+character_swimmer	湿手威利	Do not translate
+character_crab	巧手加比	Do not translate
+character_crab_disguised	巴纳克尔·琼斯？	
+character_gran	炸药哈丽特	Translate if possible
+character_helpfulhelen	刀子海伦	Translate if possible
+character_priest_glorious	大先知	A non specific description of a character.
+character_rusty	拉斯蒂	Do not translate, main character.
+character_rosie_boss	罗西	Do not translate, main character.
+character_acolyte_cutscene	教徒	*DEMO*
+resource_description_value	每个价值 $%1%{image money_small}。	 A paragraph in resource descriptions, stating its individual value. %1% is the value.
+resource_trashium	垃圾铁	*DEMO*
+resource_trashium_desc	简单来说，就是被大自然的力量焊在一起的废铁。	
+resource_copper	铜	
+resource_copper_desc	铜兼具高强度与低电阻，是高效又可靠的导电体。	
+resource_cinnabar	朱砂	
+resource_cinnabar_desc	一种鲜亮而有毒的硫化汞矿物，历史上曾被用作颜料。它能让你看起来像个「朱」百万富翁！	"Vermillion is a scarlet pigment made of Cinnabar, expression ""you look like a million dollars"""
+resource_ironium	铁英石	Like irony
+resource_ironium_desc	最纯净的形态下相对柔软，可一旦加热，就会大幅硬化。	
+resource_cornflorium	玉米蓝石	From cornflower blue, color from the flower
+resource_cornflorium_desc	野外罕见。因其迷人的蓝色晕彩，深受荷兰低地画师们的喜爱。	
+resource_obsidian	英格威石	Spoof on Yngwie Malmsteen - swedish famous guitarr virtuoso
+resource_obsidian_desc	出自马尔姆斯廷岩浆世系的真正大师级矿石。	
+resource_silver	银	
+resource_silver_desc	当成群的狼人闯进你家后院时，唯一能帮上忙的东西。它们一定会来的，只是时间问题。	Werewolves are best killed with silver
+resource_zoinkonium	佐因科石	
+resource_zoinkonium_desc	这块朴实却色彩斑斓的疙瘩，周围萦绕着一缕若有若无又黏糊糊的蜂蜜酒气味。	Spoof on video game company Zoink and their titles Zombie Vikings and Stick it to the man
+resource_gold	金	
+resource_gold_desc	一种让挖掘者和矿工们为之狂热的皇家金属。自公元前 3000 年起，就是投资者和连接器的首选。	connectors = gold are used in technology
+resource_lazurite	青金石	
+resource_lazurite_desc	一种脆性矿物，因可用作绘画和印染的颜料而备受推崇。	
+resource_saturnium	土星石	Saturnus, god of fertility
+resource_saturnium_desc	农民们相信它对收成有好处，因此播种时节会把它摆在田边。	
+resource_plutonium	钚	
+resource_plutonium_desc	一种化学元素，在闪光石大战的酝酿阶段被广泛使用。最终让天平倒向了谁也不乐见的一边。与普遍看法相反，它并不是以一只人气小狗的名字命名的。	Shiner Wars is an old conflict preceeding the game story, Pluto = disney dog
+resource_meteorum	陨石	
+resource_meteorum_desc	最早是在吉尔伯特街与温尼克街拐角处的一栋豪宅附近被发现的。	Nod to Game Maniac Mansion and the antagonist Dr Fred Edison, also the game creators Gilbert and Winnick
+resource_unobtainium	难得素	Just a spoof on the word unobtainable
+resource_unobtainium_desc	既然从来没人指望能弄到它，自然也就没什么资料可查。抱歉。	
+resource_darkmatter	暗物质	
+resource_darkmatter_desc	你妈妈总是警告你要提防的那种东西。常出没于廉价酒吧，还有……哦等等……我搞错了。	Play with mothers comments on dating bad boys
+resource_sodium	钠	NOT CURRENTLY USED
+resource_sodium_desc	经常接触它柔软、银白色的粉末，会导致快速脱水。	
+resource_aluminium	铝	NOT CURRENTLY USED
+resource_aluminium_desc	既是地球上储量最丰富、分布最广的金属。拿来制作人类传统饮料的容器再合适不过。	
+resource_beryl	绿柱石	
+resource_beryl_desc	据说能把梦想和愿望化为现实，还能消除负面能量。	
+resource_azurite	蓝铜矿	Azurite just sounds like these two expressions put together – Do as you want with this :)
+resource_azurite_desc	「照旧」和「你说得对」的合体。	
+resource_tremolite	透闪石	
+resource_tremolite_desc	德瑞博士的兄弟特雷博士和一只鼹鼠的私生子。	Dr Dre = music producer and rapper – Dr Tre is a made up brother to make a pun on the resource name – mole pun molite
+resource_topaz	黄玉	
+resource_topaz_desc	以沟通与关怀的灿烂气息笼罩四周。紫色品种极为罕见。	
+resource_ametrine	紫黄晶	
+resource_ametrine_desc	一种传说拥有奇异力量的稀有宝石。据说最大的那块就埋在一位西班牙女王的陵墓之下。	The spanish queen was said to have been given an ametrine stone as gift from the first batch leaving the mines
+resource_diamond	钻石	
+resource_diamond_desc	经典中的经典，坚硬又冰冷，就像玛格丽特·撒切尔的拥抱。不论男女，它永远是你最好的朋友。	Margareth Thatcher was chosen for her reputation as cold hearted – feel free to exchange for other politician of your country!
+resource_bismuth	铋	
+resource_bismuth_desc	约公元 1400 年由神秘的炼金术士发现。常被遗憾地误当成铅，或是那位德意志亲王兼帝国宰相——俾斯麦。	Bismuth sounds a bit like Bismarck, thats why the pun is on German Otto Bismarck, but if the mineral is named something else in your country, feel free to pun away :) https://en.wikipedia.org/wiki/Otto_von_Bismarck
+resource_imagenite	想象石	
+resource_imagenite_desc	矿工们对它是否存在争论不休。想象石嘛——想象一下没有「天堂石」，也没有「宗教石」。	A pun on song from John Lennon Imagine – imagine there's no heaven, and no religion too
+resource_amethyst	紫水晶	NOT CURRENTLY USED
+resource_amethyst_desc	它的光芒能抚平你的忧伤，激起你的情感，并引你直奔对永恒之爱的下一场追寻。	
+resource_blooddrop	血滴石	
+resource_blooddrop_desc	来自半光生物的浓缩向日之怒。	
+resource_bloodstone	血石	
+resource_bloodstone_desc	这块向日石能让持有者恢复头脑清明。	
+resource_bloodrock	血岩	
+resource_bloodrock_desc	凝结的恐惧与恶意。能让感官更敏锐，却让心灵之眼变得模糊。	
+resource_vectron	秘晶石 5-1 号 16.17.4.8	
+resource_vectron_desc	x U G N W t M g n A N O M A L Y . j D z 6 k g D E S T I N A T I O N : R i B 6 s p j 1 0 U N V h q i a k m C B N j h E R P Y 5 q b b W 6 u U O r n l 7 B 3 1 l b 8 K 2 j 1 Y U 6 v 8 F U 2 l z J J 9 U N A U T H O R I Z E D c I U M v J P N n N 6 9 f E N l N M X L 5 U u A g b C 9 6 s J s i 3 u r h q c 4 S h E T k f 4 q N N n F 2 4 x n i n n T P N N J a r 1 l I D 0 u e u 0 j i L p B O c o P C a U X v B R 6 D M n W h 8 2 F F E w X E t C q 8 2 s 9 c o L w L V V H v u p n Z s V t y e D c H m D N p m S q p K w R q X 4 E b r R I S L L R 6 k f 6 6 i c a z a F H t 8 i U P D A T E D . 6 Y G E f T R L g l n q 3 v A 8 3 H G o 4 w S y 7 x n A 7 p l W L W 0 M 8 4 0 N g l y Z 9 v 5 p O 1 C c 1 s Q F m v P S a r 6 6 R 7 D H u j u G 7 z X y 4 Q	ANOMALY. DESTINATION: UNAUTHORIZED UPDATED. this is machine code, do not translate
+resource_vectron_02	秘晶石 5-2 号 10.15.9	
+resource_vectron_desc_02	y S 0 q l X l a s I 2 L 8 M V P Z 1 s F c 1 l M v U V P l z c P O S I T I V E a b c i g S x 5 Y 6 1 N T G E r U f H C l 9 a Y t w g w o E L x C 3 y R 7 G 6 z s g Y r k e y G V 4 A C X b E J E C T I N G r l D i Y J m K X Z X r a 2 c c C Q z q 4 i i D p I x A n o 7 y 1 t r 2 k Q b b 1 u g I I S 2 4 F Z n K v n n 2 B I N P Z O D K Y F z I G u O B u V L Z R x N 3 V 8 A 1 7 M 9 A O n A 1 l o h R 6 e 4 N M F p O f 9 T C I p r t N H o X 4 X T h f j 6 P 7 X f M J V U H c C B Q k x I O H i P G e v 7 5 5 W h L V L v 8 y f t v U C v a N 4 O Z T A o r b T V Q p C Z F J a I 6 J R u Y E 4 k R 7 y t M 6 J J j R i q H U X E 8 0 0 r E I 8 o I m 9 G 2 N 4 4 C I h e k e P O S S I B L E l y l V W g e t u G k I M b E t N U P U z v s	POSITIVE EJECTING POSSIBLE this is machine code, do not translate
+resource_vectron_03	秘晶石 5-3 号 7.3.14.5	
+resource_vectron_desc_03	Q n u 2 R K B F B 2 Z 5 c M q O 1 m F p W 0 a G V k W m a S u R 5 v 1 x M 3 w P z J w q I K e D J z j 7 U g 8 D s t 9 z y P W c v G O A L 7 C y X r V s b Q q U O 1 F b s v Z q 7 q c Y M f 4 M R i 2 3 b 9 e 7 V 0 y h A B 0 I N I T I A T E D . N 6 y b 9 K p m r e b B a R u E x R r z A 1 e w h 2 8 W T 1 K a q O j D 0 L G Y w c q 7 o 6 p S x q f j V 4 q u L z A R b g w D a e w n M Q J q R 7 O C h j E G S c N j x p y w h E 3 b z r h Q x y k 7 E a R c b 2 k n Q j Y B S t k j m m O N 3 w H 5 s j q I y N 1 T L n 4 W H H p b r j c u H 3 y 8 w A o e I 8 g x J T n i g e a H L 3 x 2 Z E R O . e 0 8 b V x h T o o P i D q 8 D i X V C o 7 g C 6 L S 2 V u U b U S A G E 1 c N c I c y V q A e	GOAL INITIATED. ZERO. USAGE this is machine code, do not translate
+resource_vectron_04	秘晶石 5-4 号 12.18.2.1	
+resource_vectron_desc_04	V s c K N q 3 u J W z E g S V 5 y l u f M m y O 7 6 a w x P Y 4 s 8 i r G R E A T E R 6 M O O N j 6 z b M H r a c f w r O Q e a Z 0 C K W m 2 8 6 0 i D D C N 6 2 m 5 v C 2 h X L U q Y N 5 E K V 5 Z J 8 X a I A 5 R z m T V H u V q X 9 k B O O T m k I p G 9 9 Y L Z c 1 G c 9 p R S V C 2 m o A a O l L U 5 x N B o Q J A q t 5 Q 0 P h 0 7 3 M S m L 9 1 x Y D N n h a R p B P P H g S v p G f 0 v G T O n F Y r i v 3 t b W b j t f U Y K n w D 4 K 5 P 8 4 5 Q L e 5 2 S L 9 j D W 0 s Q f A E G p E r G L 2 f Q V a K 6 9 1 f X 9 V l M S 7 E t v o 0 z 0 4 y 4 h V I g j b L C E r p P Z P A u c 9 s h 7 3 H P k V 0 b x S u M F X 2 7 k D a h S 4 z R i S A F E b 2 M . 8 a A U e O Z t y O 2 J X 8 M 9 S 9 n J 5 U r r M f O G	GREATER MOON BOOT SAFE changed pilot to moon; this is machine code, do not translate
+resource_vectron_05	秘晶石 5-5 号 6.19.11.13	
+resource_vectron_desc_05	m x k 3 Y A m D E T E C T E D . y x 1 4 Z 6 n i 7 f o L N b Y 2 u A m j i Y W K Y Y F R W O U 9 I c u 1 A a m T E 8 X L a P f x 2 Z 0 N U N f U i f S T A T I O N . s a S g 6 4 x 6 l 4 a I l X u j o K 6 J D Y 9 w E o M T A Z H o g z m J T P M u q f I B C I e G x K 2 y v Z b S W D N U U X v 8 O J E l N q T H y O h U L s h W 4 U V o F A q j C F t E 4 9 O U T C O M E : i l e F C c 4 o c A h f 1 i t T 8 B e 1 V 9 h l W w 0 U 5 q p F R o L X a T o Q j r n P X Q c 9 B J H j Y p P q 5 j 6 F m J T e 1 W H Z t e I X G X 0 N F p R q a a 5 C b g 1 D p 2 o X j k A 9 F 0 l z T V K v V T 7 J p C w 5 P n f u w J c f h y M o 8 8 F e J t e 6 K 7 M 9 U r I Z i i D y L q R e c T H A N m 6 o s 5 t O y 0 k I l a S s U L	DETECTED. STATION. OUTCOME: THAN this is machine code, do not translate
+upgrade_lamp	矿灯	
+upgrade_broken_lamp	损坏的矿灯	
+upgrade_broken_lamp_desc	「硬着陆摔了个狠的，急需修理或更换。」	Dorothy fell and broke her lamp.
+upgrade_broken_lamp_next_level_desc	修好矿灯，才能获准入矿。	
+upgrade_lamp_desc	照亮你周围的环境。会随时间消耗燃料，燃料可在镇上补充。	
+upgrade_lamp_next_level_desc	升级矿灯可降低燃料消耗。	
+upgrade_lamp_01	谷底矿灯	Rock bottom, as in the lowest value. To hit rock bottom, etc.
+upgrade_lamp_01_desc	「总算不坏了，不过也就这样。」	
+upgrade_lamp_02	矿工明灯	
+upgrade_lamp_02_desc	「在燃烧时长上更经济。」	
+upgrade_lamp_03	改装电石灯	
+upgrade_lamp_03_desc	「更好的流量控制，烧出更旺的火。」	
+upgrade_lamp_04	指路星	
+upgrade_lamp_04_desc	「指路星啊，你的矿脉如此闪亮，今晚可否为我引路？」	Rudolf the Red nose reindeer – lyrics pun.
+upgrade_lamp_05	提灯	
+upgrade_lamp_05_desc	「最亮之日，最黑之夜，没有一块矿石能逃出我的双眼。」	Green Lantern pun – Green lantern inaguration text.
+upgrade_lamp_06	法罗斯之光	The Alexandrian Lighthouse
+upgrade_lamp_06_desc	「以熔铅加固，更能经受时间的考验。」	
+upgrade_lamp_07	不败太阳神	"*NEW* Name meaning ""Unconquered Sun"", Official sun god of the later Roman Empire and also reference to Emperor Constantines old roman coins with inscription SOL INVICTO COMITI = Commited to the Invincible Sun"
+upgrade_lamp_07_desc	「把自己献给不败的太阳吧，至少还能享受更大的光照范围。」	
+upgrade_lamp_increased_area_01	比光更大	"Backstreet Boys pun, lyrics from """"""Larger than Life"""""" too for flare."
+upgrade_lamp_increased_area_01_desc	增大矿灯的光照半径。	
+upgrade_lamp_increased_area_01_flavor	「让你的更多时光，都在光芒闪烁中度过。」	"Backstreet Boys pun, lyrics from ""Larger than Life"" too for flare."
+upgrade_lamp_light_pickup_01	召唤者	
+upgrade_lamp_light_pickup_01_desc	击败敌人时，有几率额外掉落一颗光球。	 new: minor rephrasing
+upgrade_lamp_light_pickup_01_flavor	「释放他们内心的小太阳。」	
+upgrade_lamp_infinite_light_01	暖暖内含光	Movie Eternal Sunshine on the spotless mind.
+upgrade_lamp_infinite_light_01_desc	使你的光照不会降到 50%% 以下。	
+upgrade_lamp_infinite_light_01_flavor	「在阴影里，你永远不会独行。」	
+upgrade_lamp_damaging_light_01	地狱火齿轮	Song: I am the God of hellfire by Arthur Brown*NOT CURRENTLY USED*
+upgrade_lamp_damaging_light_01_desc	对光照半径内的敌人造成伤害。	*NOT CURRENTLY USED*
+upgrade_lamp_damaging_light_01_flavor	「你会被烧到的！」	*NOT CURRENTLY USED*
+upgrade_lamp_lit_pickups_01	俱毗罗之火	 Kubera – Hindu Mythology Lord of Wealth, Quote is from Thomas Aquinas
+upgrade_lamp_lit_pickups_01_desc	让掉落物自身发光，更容易被发现。	
+upgrade_lamp_lit_pickups_01_flavor	「与其只是闪耀，不如去照亮别人。」	
+upgrade_lamp_lightning_reflexes	飞侠反应	" Gordon is a reference to character Flash Gordon and particularily important is the """"Flash"""" part which is referencing this upgrade being for the light."""
+upgrade_lamp_lightning_reflexes_desc	提高你自动闪避落石与各类致命陷阱的概率。	
+upgrade_lamp_lightning_reflexes_flavor	「靠这一记闪光救自己！」	"*NEW* Quote is a reference to Queen Song ""Flash"" and the lyrics- He save with a mighty hand every man, every woman every child, with a mighty Flash"
+upgrade_lamp_eye_for_weakness	软肋之眼	 Text from Pink Floyd's song Another brick in the wall: We don't need no education ,We don't need no thought control, All in all you're just another brick in the wall . Quote by Joseph Ford Newton regarding intolerans, hate and not enough love in the world.
+upgrade_lamp_eye_for_weakness_desc	照向墙壁时，你能看出它的薄弱之处。你不需要什么教育，也不需要什么思想控制，盯着墙看就行。	
+upgrade_lamp_eye_for_weakness_flavor	「人们筑了太多墙，却没造几座桥。」	
+upgrade_pickaxe	鹤嘴锄	
+upgrade_pickaxe_desc	多萝西的主要挖掘工具。	
+upgrade_pickaxe_next_level_desc	升级鹤嘴锄，提升挖掘效率。	 This means that whatever you hit, you'll need to hit it two times less when you equip this cog in your Pickaxe
+upgrade_pickaxe_01	锈蚀鹤嘴锄	it's rusty
+upgrade_pickaxe_01_desc	「该挖的都挖过了，这点毫无疑问。」	
+upgrade_pickaxe_02	铁质鹤嘴锄	
+upgrade_pickaxe_02_desc	「矿工的基本工具。」	
+upgrade_pickaxe_03	巴杜尔握柄鹤嘴锄	 Bardur is an Icelandic half-troll half-man from their mythology.
+upgrade_pickaxe_03_desc	「低调，但结实的伙伴。」	
+upgrade_pickaxe_04	皮卡丘鹤嘴锄	Pun on Pikachu
+upgrade_pickaxe_04_desc	「尺寸用的是日本传统的町制量法。」	Based on the old Japanese Cho measuring system, cho, an ancient Japanese unit of length approximately equal to 109.1 meters
+upgrade_pickaxe_05	合金钢鹤嘴锄	 Reordered some names
+upgrade_pickaxe_05_desc	「独家的碳化处理，让每一次挥动都恰到好处。」	 Reordered some names
+upgrade_pickaxe_06	钨钢鹤嘴锄	 Reordered some names
+upgrade_pickaxe_06_desc	「密度与韧性刚刚好，专属的高端挖掘体验。」	 Reordered some names
+upgrade_pickaxe_07	荒原北地鹤嘴锄	 Reordered some names
+upgrade_pickaxe_07_desc	「更耐用，也更高效。北地荒原正需要这个。」	 Reordered some names
+upgrade_pickaxe_08	圣殿骑士鹤嘴锄	 Reordered some names
+upgrade_pickaxe_08_desc	「配重完美，挥起来像是它自己在挖。」	 Reordered some names
+upgrade_pickaxe_enemy_damage_01	磨利刃口	This is an upgrade for the pickaxe
+upgrade_pickaxe_enemy_damage_01_desc	对敌人造成额外伤害。	
+upgrade_pickaxe_enemy_damage_01_flavor	「第一刀最深。」	From song The first cut is the deepest.
+upgrade_pickaxe_speed_01	午夜快车	Pun on movie title Midnight Express
+upgrade_pickaxe_speed_01_desc	优化空气动力学，让老伙计挥得更快。	 new: minor rephasing
+upgrade_pickaxe_speed_01_flavor	「没有那股摇摆劲儿，这歌儿就不算数！」	Old Duke Ellington song.
+upgrade_pickaxe_resource_damage_01	资源拳馆	
+upgrade_pickaxe_resource_damage_01_desc	对资源砖块造成额外伤害。	
+upgrade_pickaxe_resource_damage_01_flavor	「要么走我的道，要么走砖道。」	Spoof on Patrik Swayzee line from Roadhouse: My way or the highway
+upgrade_pickaxe_knockback_01	后坐力全开	Movie Total Recall
+upgrade_pickaxe_knockback_01_desc	命中时把敌人击退得更远。	
+upgrade_pickaxe_knockback_01_flavor	「拜拜了您嘞。」	Arnold Schwartzenegger quote from T2
+upgrade_pickaxe_deflect_projectiles_01	退还寄件人	
+upgrade_pickaxe_deflect_projectiles_01_desc	可以在半空中击飞弹丸，让它掉头飞回去。	 new: minor rephrasing.
+upgrade_pickaxe_deflect_projectiles_01_flavor	「亲手扭转命运。」	
+upgrade_pickaxe_fire	点火战斧	
+upgrade_pickaxe_fire_desc	让你信赖的鹤嘴锄带上火焰与射程，伤害也更高。可能还有别的用处……	
+upgrade_pickaxe_fire_flavor	「把火调大点！」	
+upgrade_pickaxe_bonus_xp	猎手之刃	
+upgrade_pickaxe_bonus_xp_desc	用鹤嘴锄击败敌人时额外获得 +5 经验值。	
+upgrade_pickaxe_bonus_xp_flavor	「猎人要是只带回来一堆蘑菇，就别提他这次打得怎么样了。」	 Old Ghanaian proverb meaning that the hunter didn't get anything that he hunted so instead he picked mushrooms, but telling him that might hurt his feelings
+upgrade_pickaxe_bounty	赏金猎人	
+upgrade_pickaxe_bounty_desc	用鹤嘴锄解决敌人，能换来一笔现金。	
+upgrade_pickaxe_bounty_flavor	「有人为钱，有人为猎。」	
+upgrade_pickaxe_health_pickup	治疗者	
+upgrade_pickaxe_health_pickup_desc	用鹤嘴锄击败敌人时，有几率额外掉出一颗生命球。	
+upgrade_pickaxe_health_pickup_flavor	「我一有这种感觉，就得分段治愈。」	"*NEW* Marvin Gaye song ""sexual healing"""
+upgrade_backpack	背包	
+upgrade_backpack_desc	用来装矿石和宝石。	
+upgrade_backpack_next_level_desc	升级背包，多获得一个装矿石和宝石的格位。	
+upgrade_backpack_01	矿工背包	
+upgrade_backpack_01_desc	「不算大，但各种矿石和宝石都装得下。」	
+upgrade_backpack_02	鼩鼱皮包	
+upgrade_backpack_02_desc	「给鼩鼱开刀是精细活儿，所以如今剩下的也没几只了。」	"Pun on Shakespeare play ""Taming of the shrew"""
+upgrade_backpack_03	袋中之袋	
+upgrade_backpack_03_desc	「名字里就写着呢。真的。」	
+upgrade_backpack_04	特洛伊麻袋	 Pun on the lost epic of ancient Greek litterature, The Sack of Troy
+upgrade_backpack_04_desc	「尽管一头栽进爱里——毕竟谁还没有个阿喀琉斯之踵呢？」	 Pun on Achillean heel,expression meaning where your weakness is
+upgrade_backpack_05	竟然只是个包	"Pun on the old ""I can't believe it's not butter"" https://en.wikipedia.org/wiki/I_Can%27t_Believe_It%27s_Not_Butter!"
+upgrade_backpack_05_desc	「空间够大，什么都装得下！好用在每一样东西上。」	When re-released the product had an additional line on the package - Good on everything.
+upgrade_backpack_06	小精灵背包	
+upgrade_backpack_06_desc	「午夜之后可别喂它！」	 A pun on the creatures Gremlins from movie Gremlins. They get evil if they eat after midnight.
+upgrade_backpack_07	精灵拎包	Elves like Legolas from Lord of The rings
+upgrade_backpack_07_desc	「犁地的事交给农夫吧，但游泳要挑水獭，掠过草叶或踏雪而行——那就该选个精灵。」	Pun on Legolas quote: let a ploughman plough, but choose an otter for swimming, and for running light over grass and leaf, or over snow--an Elf.
+upgrade_backpack_08	一包装下所有	Lord of the Rings pun - One ring to tame them all.
+upgrade_backpack_08_desc	「老梗重弹，人人都爱；这个包你更会爱。真的。」	
+upgrade_backpack_09	猛犸巨包	 The big and extinct Elephant-like creature.
+upgrade_backpack_09_desc	「毛茸茸，还宽敞。」	
+upgrade_backpack_10	薄伽梵歌包	Pun on the Hindu Scripture Bhagavad Gita https://en.wikipedia.org/wiki/Bhagavad_Gita
+upgrade_backpack_10_desc	「神话般的容量。别事后才后悔，把人生的富足装满它就行，吠陀你说呢？」	sanskrit vedanta – vedan't ya? Hinduism - Hindsight
+upgrade_backpack_magnetic_pull_01	磁力分离器	
+upgrade_backpack_magnetic_pull_01_desc	把露出的资源吸向你。	 new: minor rephrasing
+upgrade_backpack_magnetic_pull_01_flavor	「飞来咒！」	Harry Potter pun on spell accio = fetch
+upgrade_backpack_extra_ore_01	弗雷尔口袋	 Norse God Freyr owned a ship that he could fold into his pocket when not needed
+upgrade_backpack_extra_ore_01_desc	每个普通格位都能额外存放一块矿石。	
+upgrade_backpack_extra_ore_01_flavor	「散文、诗篇与美人。」	 Taken from norse mythology, The books of Snorri, The prose Edda, The poetic Edda.
+upgrade_backpack_extra_gem_01	双格仓库	
+upgrade_backpack_extra_gem_01_desc	每个格位可以存放两颗宝石。	 new: rephrasing
+upgrade_backpack_extra_gem_01_flavor	「小小格位，大大好处。」	
+upgrade_backpack_discard_give_money_01	弃物换钱	
+upgrade_backpack_discard_give_money_01_desc	丢弃资源时，可以拿到它折算价值的一部分现金。	
+upgrade_backpack_discard_give_money_01_flavor	「除了起点，哪儿都不是终点。」	Lyrics From Sades song Smooth Operator
+upgrade_backpack_discard_give_health	生命重环	 Pun on Elton john song circle of life meaning that everything goes around and comes back to life – from song circle of life, Recycle the present is just a quote on how recycling today will make the future a better place.
+upgrade_backpack_discard_give_health_desc	丢弃资源可以回复少量生命，丢宝石回复的生命比丢矿石更多。	
+upgrade_backpack_discard_give_health_flavor	「回收当下，拯救未来。」	
+upgrade_backpack_lower_death_penalty_01	死神折扣	
+upgrade_backpack_lower_death_penalty_01_desc	死亡时损失的资源更少。	 new: minor rephrasing
+upgrade_backpack_lower_death_penalty_01_flavor	「别怕死神。」	Blue Öyster Cult cult classic song Don't fear the reaper
+upgrade_backpack_town_portal	赦免之门	
+upgrade_backpack_town_portal_desc	可以瞬间返回埃尔马奇诺，且不会损失任何资源。在「系统」标签页中启用此能力。\n\n{format bold}在洞穴中或身处险境时无法使用。能力图标 {image town_portal_small} 会告诉你什么时候能用。{format reset}	El Machino is the name of the city
+upgrade_backpack_town_portal_flavor	「你的东西，还是你的。」	
+upgrade_backpack_double_resources	双彩虹	Famous Internet meme Double Rainbow https://www.youtube.com/watch?v=OQSNhk5ICTI
+upgrade_backpack_double_resources_desc	有几率从一块资源砖里一次挖出两份资源。	new: minor rephrasing
+upgrade_backpack_double_resources_flavor	「太浓烈了！」	From meme double rainbow
+upgrade_backpack_pickup_money	流浪汉王	
+upgrade_backpack_pickup_money_desc	拾取低价值资源时立刻变现，价值越低挣得越多。价值超过 $7 的资源则毫无用处。	
+upgrade_backpack_pickup_money_flavor	「就像那些了不起的故事里的流浪汉先生——故事烂得破破烂烂，却真真切切。」	 Quote from Tolkiens books, character Samwise Gamgee's line: It's like in the great stories, Mr. Frodo, the ones that really mattered.
+upgrade_backpack_extra_value	雅痞开香槟	Pun on Bruce Willis Line in Die Hard, yippie ki-yay combined with yuppie as in newly rich person that makes money
+upgrade_backpack_extra_value_desc	出售资源时能多拿 30%% 现金。	
+upgrade_backpack_extra_value_flavor	「这玩意儿会印钱！」	From Internet meme: http://knowyourmeme.com/memes/it-prints-money
+upgrade_armor	护甲	
+upgrade_armor_desc	护甲能护你远离地下的危险。	
+upgrade_armor_next_level_desc	升级护甲，提升你的生命上限。	
+upgrade_armor_01	铁板护甲	
+upgrade_armor_01_desc	「基础防护护甲，没什么花哨的。」	
+upgrade_armor_02	坚固护甲	
+upgrade_armor_02_desc	「比初级款结实些，但本质还是初级货。」	
+upgrade_armor_03	硬化护甲	
+upgrade_armor_03_desc	「在危险环境里能提供出色的防护。」	
+upgrade_armor_04	淬火护甲	
+upgrade_armor_04_desc	「欧洲传统工艺的差异化淬火。」	
+upgrade_armor_05	名扬护甲	
+upgrade_armor_05_desc	「它想永远活着，也想学着飞得更高。」	From lyrics to song Fame from movie Fame
+upgrade_armor_06	毁灭护甲	
+upgrade_armor_06_desc	「标准安保型护甲，专为趟浑水而设计。」	"From Doom game manual description of their armor and pun on title ""knee-deep in the dead"" – the first level from original Doom"
+upgrade_armor_07	满月护甲	
+upgrade_armor_07_desc	「站在地狱门前，它一步也不退。」	"Reference to Tom Petty's song ""Won't back down"" from album ""Full Moon Fever"""
+upgrade_armor_08	凤凰护甲	
+upgrade_armor_08_desc	「起身，拍掉肩上的灰烬，你便是崭新的一颗星。」	Thou – old english
+upgrade_armor_reduce_falldamage_01	美洲狮爪	 Landing soft like the cougar feline
+upgrade_armor_reduce_falldamage_01_desc	减少你受到的坠落伤害。	
+upgrade_armor_reduce_falldamage_01_flavor	「坠落的时候，记得接住我。」	
+upgrade_armor_thorns	因果护甲	
+upgrade_armor_thorns_desc	任何碰伤你的家伙都会受到反伤。	
+upgrade_armor_thorns_flavor	「玫瑰浑身是刺。」	A power ballad song by band Poison
+upgrade_armor_guts	真·幸存者	A spoof on Hasselhoff's song True Survivor for short film Kung Fury
+upgrade_armor_guts_desc	首次受到致命伤害时，改为回复满血。回到镇上即可重置该能力。	
+upgrade_armor_guts_flavor	「从灰烬中呼唤归来，做个真正的幸存者。」	
+upgrade_armor_resistliquids	维达尔战靴	Vidar = The Norse God that slayed the Fenrir Wolf
+upgrade_armor_resistliquids_desc	短时间内让你抵抗酸液与岩浆。	
+upgrade_armor_resistliquids_flavor	「这双靴子就是用来走的。踩在酸液和岩浆上。」	
+upgrade_armor_damage_reduction	超级复合护甲	
+upgrade_armor_damage_reduction_desc	减少受到的伤害。	
+upgrade_armor_damage_reduction_flavor	「量一量史上最结实的防护。」	
+upgrade_armor_rainbow_orbs	核心多样性	"*NEW* Song ""As long as you love me"" by Backstreet Boys. I don't care who you are, Where you're from, What you did, As long as you love me. The terms diversity, fluid and rainbow are used as an hommage to tolerance and the LGBTQ community."
+upgrade_armor_rainbow_orbs_desc	一件流动多彩的护甲，每次击败敌人都有几率掉落 3 颗彩虹球。	
+upgrade_armor_rainbow_orbs_flavor	「它不在乎你是谁、从哪来、挖什么——只要你穿着它。」	
+upgrade_armor_deflect	芳纶护甲	
+upgrade_armor_deflect_desc	弹开第一个击中你的弹丸，冷却需要 30 秒。	
+upgrade_armor_deflect_flavor	「我是橡皮，你才是胶水。」	A riposte used when someone calls you a name. Indicates that whatever ... I'm rubber you're glue, your words bounce off me and stick to you. Also a nod to its usage in Monkey Island game series.
+upgrade_watertank	水箱	
+upgrade_watertank_desc	你的许多工具都要用水，而水散落在矿井各处的水洼里。	
+upgrade_watertank_next_level_desc	升级水箱，扩充你的储水总量。	
+upgrade_watertank_01	普通水罐	
+upgrade_watertank_01_desc	「蒸汽技术的基石。」	
+upgrade_watertank_02	麦尔维尔调压阀	Herman Melville - author of Moby Dick
+upgrade_watertank_02_desc	「为水压技术添一股古典气息。」	
+upgrade_watertank_03	臭名昭著的 W.E.T。	The Notourious B.I.G. and his song Mo money Mo problems
+upgrade_watertank_03_desc	「水越多，劲越大。」	
+upgrade_watertank_04	慈悲蓄水池	Old band The Sisters of Mercy
+upgrade_watertank_04_desc	「梦见洪水。」	One of their songs
+upgrade_watertank_05	鹦鹉螺 2 号	From Captain Nemo's submarine Nautilus
+upgrade_watertank_05_desc	「两万海里的水。」	Spoof on Jules Verne's book Twenty Thousand Leagues under the sea
+upgrade_watertank_water_pickup_01	造雨机	
+upgrade_watertank_water_pickup_01_desc	击败敌人时，有几率额外掉落一颗水球。	 new: minor rephrasing.
+upgrade_watertank_water_pickup_01_flavor	「雨点不停地落在你头上。」	BJ Thomas song Raindrops Keep falling on my head
+upgrade_watertank_improved_water_pump	节奏拉满	Technotronics old song
+upgrade_watertank_improved_water_pump_desc	从水洼中吸水的速度更快。	
+upgrade_watertank_improved_water_pump_flavor	「一边跺脚，一边把节奏拉满。」	From the song Pump up the Jam
+upgrade_watertank_water_condenser	水汽发生器	
+upgrade_watertank_water_condenser_desc	把湿气转化为流动的水，持续补充你的水量。	
+upgrade_watertank_water_condenser_flavor	「雨停了，我看得一清二楚。」	Jimmy cliff song lyrics: I can see clearly now the rain is gone
+upgrade_watertank_light_orbs_to_water	追风者	
+upgrade_watertank_light_orbs_to_water_desc	这台冷凝装置能把光球变成水球，但不影响彩虹球。	
+upgrade_watertank_light_orbs_to_water_flavor	「光变水，水变酒——这招用了几千年了。」	Reference to the Bible where Jesus turned water into wine
+upgrade_watertank_regeneration	水生再生	
+upgrade_watertank_regeneration_desc	身处水池中时会不断恢复生命。	 new: minor rephrasing
+upgrade_watertank_regeneration_flavor	「把我护理回健康。」	
+upgrade_minimap	地图	
+upgrade_minimap_desc	记住你走过的地方，也记住你将去的地方。	
+upgrade_minimap_01	地图	
+upgrade_minimap_01_desc	「你需要的只是计划、路线图，以及继续前行的勇气。」	Quote from Earl Nightingale, american writer
+upgrade_minimap_quest_pointer	地图标记	 (Renamed)
+upgrade_minimap_quest_pointer_desc	在你的地图上标出任务目标（{image quest_pointer_arrow} 和 {image quest_pointer_crosshair}）。\n\n{format bold}如果你更想自己乱逛，可以关掉这个齿轮模块。{format reset}	 Text within { } should not be translated.
+upgrade_minimap_quest_pointer_flavor	「如同猎鹰循着蹄印，它会引你走完这一程。」	A nod to Lemmy's Show and the character Falconhoof. https://www.youtube.com/watch?v=oWmiShFb0go
+upgrade_minimap_mineral_detector	多宝地图	Nod to the Harry Potter Marauder's Map
+upgrade_minimap_mineral_detector_desc	在小地图上显示所有资源。	
+upgrade_minimap_mineral_detector_flavor	「罗杰，再来点矿。」	Small pun on actor Roger Moore
+upgrade_minimap_hp_bar	奥丁之凝视	 Odin – all-seeing father of norse mythology, quote is merely a question without reference, feel free to make it into your own languages equivalent
+upgrade_minimap_hp_bar_desc	你伤害过敌人之后，就能看见对方的血量。	
+upgrade_minimap_hp_bar_flavor	「心眼之外，是什么？」	
+upgrade_run_boots	冲刺液压	*DEMO*
+upgrade_run_boots_desc	移动时按住 {indicator run} 即可奔跑。\n奔跑能让你移动更快、跳得更高。	
+upgrade_run_boots_flavor	「要是能再快一点，就能跑赢时间。」	I Blame Coco lyrics from song Quicker
+upgrade_buddy	芬恩	Name
+upgrade_buddy_desc	一个神秘的幽灵般的存在，如今把你的蒸汽炉当成了家。	
+upgrade_fate	命运引擎	
+upgrade_fate_desc	神秘升级，能拨动驱动宇宙的齿轮。	
+upgrade_fate_flavor	「宇宙的征兆，就写在你的眼里。」	Black Sabbath lyrics from song Symptom of the universe
+upgrade_fate_bloodquest	{image danger}血之契约{image danger}	
+upgrade_fate_bloodquest_desc	以血为代价，换取赏金！\n敌人死亡时掉落血石的概率翻倍，但它们对你造成的伤害也会提高。\n\n{format bold}启用这个齿轮模块会让你的任务艰难许多。仅推荐老手尝试。{format reset}	Blood Stone is a resource in the game. Text within { } should not be translated. 
+upgrade_fate_bloodquest_flavor	「双刃剑，名副其实。」	
+upgrade_fate_xpx2	{image danger}寻险者传说{image danger}	
+upgrade_fate_xpx2_desc	击杀获得的经验值翻倍，但敌人只有在创意击杀或获得奖励时才会掉落光球。\n\n{format bold}启用这个齿轮模块会让你的任务艰难许多。仅推荐老手尝试。{format reset}	Text within { } should not be translated. 
+upgrade_fate_xpx2_flavor	「收益越大，代价越大。」	Made up proverb
+upgrade_fate_explosions	{image danger}死亡爆破{image danger}	
+upgrade_fate_explosions_desc	敌人死亡时会爆炸。\n\n{format bold}启用这个齿轮模块会让你的任务艰难许多。{format reset}	Text within { } should not be translated. 
+upgrade_fate_explosions_flavor	「愿爆炸降临。」	Let there be light, from the bible
+upgrade_fate_resource_exploder	十字燃烧	 Criss-Cross is refering to that the adjacent tiles will break in a cross pattern. Totally krossed out is Rap duo Kriss-Kross debut album, so it's a pun on that, but with correct spelling with c, not k.
+upgrade_fate_resource_exploder_desc	打碎资源砖时会产生小型爆炸，伤害四周相邻的方块。	
+upgrade_fate_resource_exploder_flavor	「彻底交错了。」	
+upgrade_fate_hell_cave_sigil	天狱之印	 Latin for Seal of Heaven and Hell
+upgrade_fate_hell_cave_sigil_desc	攀上孤绝之巅\n荒漠呼啸相拥\n飞上天空定下你的命运\n在一个奇异而美妙的地方	
+upgrade_fate_hell_cave_sigil_flavor	「命运，与我同行。」	 Nod to Twin Peaks: Fire Walk With Me, meaning that you invite the devil to join you. Fate walk with me implies that you invite fate into your life.
+upgrade_steampack	喷气发动机	
+upgrade_steampack_desc	按住 {indicator jump} 即可飞行。\n这台实验性柴油燃烧引擎不耗水，但很快就会过热。	
+upgrade_steampack_next_level_desc	升级喷气发动机，让它撑得更久。	
+upgrade_steampack_01	塞科德 38 型	From Rocketeer comic origin 1939, character Cliff Secord
+upgrade_steampack_01_desc	「基础的直列四缸引擎。」	
+upgrade_steampack_02	双旋涡	
+upgrade_steampack_02_desc	「风冷，倒置布局。」	
+upgrade_steampack_03	罗讷 69 型	Reference to a French WW1 engine.
+upgrade_steampack_03_desc	「风冷与水冷合一。要么全上，要么全无，宝贝。」	
+upgrade_steampack_slayer	冲压猛力	
+upgrade_steampack_slayer_desc	使用喷气发动机冲刺时，与你接触的敌人和脆弱方块都会被摧毁。	
+upgrade_steampack_slayer_flavor	「夹在疯狂与烈焰之间。」	Reference to Eric Clapton song Grand Illusion
+upgrade_steampack_feather_fall	巡航控制	 References is to song Falling by Julee Cruise, and song line Don't let yourself be hurt this time.
+upgrade_steampack_feather_fall_desc	喷气发动机过热时，继续按住 {indicator jump} 可以减缓下落速度。	
+upgrade_steampack_feather_fall_flavor	「这次别再伤着自己了。」	
+upgrade_steampack_boost	牛仔加力	 Quote from character Maverick from movie Top Gun. Maverick Afterburner is also a reference to the character played by Tom Cruise.
+upgrade_steampack_boost_desc	提升喷气发动机的速度，轰起油门，听听她的咆哮。	
+upgrade_steampack_boost_flavor	「我渴望，渴望速度。」	
+upgrade_steampack_in_air_cooling	空中风冷	"*NEW* Eastbound and down is a song from the movie ""Smokey and the Bandit"" Cletus Snow is a character from the movie, and his dog's name is Fred."
+upgrade_steampack_in_air_cooling_desc	在半空中松开 {indicator jump} 就能给喷气发动机降温。由斯诺与弗雷德公司制造。	
+upgrade_steampack_in_air_cooling_flavor	「一路向东向下，千万别过热！」	
+upgrade_pressurebomb	压力炸弹	
+upgrade_pressurebomb_desc	可以向前、向上或向下投掷，会消耗水量。\n按 {indicator tool_pressurebomb} 投掷！	
+upgrade_pressurebomb_next_level_desc	升级压力炸弹，让它能被扔得更远。	
+upgrade_pressurebomb_01	渗透节拍器	Osmotic= water pressure terminology
+upgrade_pressurebomb_01_desc	「高压带来大力，也带来中档偏头痛。」	A small refernence, mid-range migraine, to song The Message by Grandmaster Flash and the Furious Five
+upgrade_pressurebomb_02	斯科兰德静压	Per Scholander= physiologist renowned for pressure bomb technology
+upgrade_pressurebomb_02_desc	「把那股高压破坏力扔得更远！」	
+upgrade_pressurebomb_03	酸液炸弹	
+upgrade_pressurebomb_03_desc	「嘿你这小炸弹，去狂野一把吧。」	Reference to Scooter song Acid Bomb
+upgrade_pressurebomb_04	碰碰炸弹	"*NEW* Reference: Song Who Put The Bomp by Barry Mann: ""Who put the bomp in the bomp bah bomp bah bomp / Who put the ram in the rama lama ding dong / Who put the bop in the bop shoo bop shoo bop / Who put the dip in the dip da dip da dip."" =So now you can throw the bomb further = bomb bah LONGA' =longer"
+upgrade_pressurebomb_04_desc	「是谁把『长』字塞进了碰碰炸弹？反正不是我，不过现在你的炸弹飞得更远了！」	
+upgrade_pressurebomb_brickbreaker	破岩弹壳	
+upgrade_pressurebomb_brickbreaker_desc	让你的压力炸弹能炸碎比以前更硬的岩石！	
+upgrade_pressurebomb_brickbreaker_flavor	「你要打给谁？」	Ghostbusters pun - When there's something strange in the neighbourhood, who ya gonna call
+upgrade_pressurebomb_launcher	榴弹发射器	
+upgrade_pressurebomb_launcher_desc	按住{indicator tool_pressurebomb}，就能沿弧线发射榴弹，造成大范围破坏。	
+upgrade_pressurebomb_launcher_flavor	「别弄断我的弧线，我这脆弱又心碎的弧线。」	Billy Ray Cyrus song Achy breaky heart
+upgrade_pressurebomb_improved_water	减税政策	*NOT CURRENTLY USED*
+upgrade_pressurebomb_improved_water_desc	耗水量减半。	*NOT CURRENTLY USED*
+upgrade_pressurebomb_improved_water_flavor	「这一劈，配得上摩西。」	*NOT CURRENTLY USED* Biblical referense to Moses
+upgrade_pressurebomb_water_pickup	湿湿湿炸弹	
+upgrade_pressurebomb_water_pickup_desc	被压力炸弹炸毁的方块会额外掉落一颗水球。	
+upgrade_pressurebomb_water_pickup_flavor	「水无处不在。」	Reference to band Wet Wet Wet and their song Love is all around
+upgrade_pressurebomb_increased_radius	压力增幅器	*NOT CURRENTLY USED*
+upgrade_pressurebomb_increased_radius_desc	压力炸弹的冲击波可以伤到更远的敌人。	*NOT CURRENTLY USED*
+upgrade_pressurebomb_increased_radius_flavor	「再试一次吧，挥挥手告别，挥挥手告别。」	*NOT CURRENTLY USED* Chris Cornell song wave Goodbye
+upgrade_pressurebomb_self_immunity	燃烧瓶疫苗	Pun on Molotov Cocktail
+upgrade_pressurebomb_self_immunity_desc	压力炸弹不会再伤到你自己。	
+upgrade_pressurebomb_self_immunity_flavor	「怎样才能远离危险？疫苗永远别停。」	
+upgrade_pressurebomb_launcher_triple	三原力榴弹	 ThreeForce is a reference to the Legend of Zelda TriForce, The quote is just a rhyme and not important.
+upgrade_pressurebomb_launcher_triple_desc	蓄力发射压力榴弹时，这个玄乎的玩意儿能让你一次射出三颗压力榴弹！	
+upgrade_pressurebomb_launcher_triple_flavor	「三倍的惊喜，三倍的开心。」	
+upgrade_pressurebomb_air_bomb	空中突袭者	 Norman Greenbaum song lyrics Spirit in the sky, pun on somebody being a mean spirit = bad and mean to people.
+upgrade_pressurebomb_air_bomb_desc	让你能在半空中发射压力炸弹，所以飞上天，从安全距离扔炸弹吧！	
+upgrade_pressurebomb_air_bomb_flavor	「我会向天上那个恶灵推荐你的。」	
+upgrade_jackhammer	风钻	
+upgrade_jackhammer_desc	出色的挖掘工具，专克坚硬材料，但拿敌人没办法。靠水驱动。按住{indicator tool_jackhammer}可获得更强威力！	
+upgrade_jackhammer_next_level_desc	升级风钻，大幅提高挖掘效率。	
+upgrade_jackhammer_01	加百列的大锤	Pun on Peter Gabriels song Sledgehammer
+upgrade_jackhammer_01_desc	「它想当你的风钻！」	Pun on Peter Gabriels song Sledgehammer - I want to be your sledgehammer
+upgrade_jackhammer_02	泰坦钻头	Titans=Mythological adversaries to the gods
+upgrade_jackhammer_02_desc	「燃料效率更高了，一桶水能干出更多爆破活儿。」	Removed MC Hammer reference
+upgrade_jackhammer_03	「伊万·德拉戈」四型	From Rocky 4 - Character Ivan Drago
+upgrade_jackhammer_03_desc	「钻头用碳化钨加固过了，就为了那股『我一定要打垮你』的狠劲儿。」	"His signature phrase ""I must break you"""
+upgrade_jackhammer_04	雷神之锤驱动	In norse mythology Mjölnir is the hammer of the mighty Thor
+upgrade_jackhammer_04_desc	「宇宙与混沌正在召唤。」	
+upgrade_jackhammer_improved_water	干爽快拳	Jab - to punch NOT CURRENTLY USED
+upgrade_jackhammer_improved_water_desc	耗水量减半。	NOT CURRENTLY USED
+upgrade_jackhammer_improved_water_flavor	「是挺热的，不过是干热。」	NOT CURRENTLY USED
+upgrade_jackhammer_faster_windup	合成润滑剂	
+upgrade_jackhammer_faster_windup_desc	提高风钻的启动速度。	
+upgrade_jackhammer_faster_windup_flavor	「加满油，准备出发。」	Frankie goes to Hollywood song Relax
+upgrade_jackhammer_faster_maxspeed	上古正义气缸	Tribute to band KLF - also known as the Justified Ancients of Mu Mu
+upgrade_jackhammer_faster_maxspeed_desc	强化型气动气缸。可以提高最大工作转速，但耗水量也会增加。	
+upgrade_jackhammer_faster_maxspeed_flavor	「就像坐上开往恍惚中央的末班车！」	Their tune Last train to Trancentral
+upgrade_jackhammer_push	滑流喷射器	
+upgrade_jackhammer_push_desc	风钻每次凿穿岩石，都会把你往前推一把。	
+upgrade_jackhammer_push_flavor	「我们是滑流中的岛屿，我们就是这样。」	Pun on Dolly Parton and Kenny Rodgers song Islands in the stream lyrics
+upgrade_jackhammer_shockwave	震地轰鸣	DO NOT TRANSLATE, NOT CURRENTLY USED
+upgrade_jackhammer_shockwave_desc	让你的风钻一次破坏一整排方块。	DO NOT TRANSLATE, NOT CURRENTLY USED
+upgrade_jackhammer_shockwave_flavor	「你一下子就能回家见家人了。」	DO NOT TRANSLATE, NOT CURRENTLY USED Reference to Guile from Street Fighter-series
+upgrade_jackhammer_slower_winddown	克莱普顿阻尼器	"*NEW* Slow Hand – Eric Claptons nickname, quote is flavor from his song ""Going down slow"": I feel like I'm going, I'm going down slow."
+upgrade_jackhammer_slower_winddown_desc	增加较慢的停转过程，让风钻在使用后保持高速运转更长时间。	
+upgrade_jackhammer_slower_winddown_flavor	「我感觉自己正在离去，慢慢地、慢慢地沉下去。」	
+upgrade_hook	抓钩	It's like a grappling hook
+upgrade_hook_desc	按{indicator tool_hookshot}使用。会把你朝按住的方向拉过去。对敌人使用可产生多种效果。	
+upgrade_hook_next_level_desc	升级以增加射程。	
+upgrade_hook_01	抓钩	
+upgrade_hook_01_desc	「钩了拉，拉了钩——抓钩差不多就这点本事。」	 Minor rephracing
+upgrade_hook_long	远程抓钩	
+upgrade_hook_long_desc	进一步增加那可爱的蓝色抓钩的射程！	
+upgrade_hook_long_flavor	「钩上了天花板。」	Pun on Blue Swede song Hooked on a feeling.
+quest_get_to_elmachino	~前往埃尔马奇诺~	
+quest_talk_to_mayor	~和镇长谈谈~	
+quest_gather_resources	~开采资源~	
+obj_gather_resources	已收集：$%1%{image money_small_up} / $%2%{image money_small_up}	
+quest_sell_resources	~出售资源~	
+quest_fix_lamp	~修好矿灯~	
+quest_lit_the_lamp	~进入阿凯亚~	
+quest_find_teleporter	~修好气动管道~	
+quest_investigate_cave_in	~清理通道~	
+quest_get_pressurebomb	~寻找炸药~	
+quest_clear_cave_in	~清理通道~	
+quest_get_jackhammer	~寻找采矿站~	
+quest_report_to_mayor	~和镇长谈谈~	
+quest_find_the_hub	~进入闪光石之乡~	
+quest_talk_to_rosie	~和罗西谈谈~	
+quest_get_grapplinghook	~进入采矿站~	
+quest_find_rocketeer	~寻找智能机器人~	
+quest_enter_firetemple	~进入毁灭者神殿~	
+quest_kill_priest	~直面大先知~	
+quest_destroy_temple_generators	~破坏装置~	
+quest_enter_vectron	~探索维克特隆~	
+quest_report_to_rosie_vectron1	~返回绿洲~	
+quest_hubtube	~寻找其他入口~	
+quest_confront_rosie	~对质罗西~	
+quest_destroy_the_last_generators	~摧毁装置~	
+quest_objective_in_progress	{image objective_in_progress}	
+quest_objective_finished	{image objective_finished}	
+quest_destroy_the_last_generators_objective_guidance	指引神殿 %3%	 Keep name same as level_temple_of_guidance
+quest_destroy_the_last_generators_objective_fire	毁灭者神殿 %3%	 Keep name same as level_fire_temple
+quest_destroy_the_last_generators_objective_yarrow	亚罗 %3%	 Keep name same as level_yarrow
+banner_bonusup	出售加成提高了！	
+banner_bonusup_text	加成：%1%%%	
+banner_levelup	解锁了新的升级！	
+banner_levelup_text	前往工作台购买	
+banner_gain_ability	获得%1%！	Value is the upgrade you recieve *DEMO*
+banner_died_header	你被拆成废铁了	*DEMO*
+banner_blueprint_header	{image cogs_up} %1%	
+banner_blueprint_text_in_tools	查看改装件：{indicator_high menu_next_tab}	
+banner_blueprint_text_other	前往工作台装备	
+banner_teleport_header	传送管道已解锁！	
+banner_secret_header	发现秘密区域！	*DEMO*
+banner_artifact_text	已加入你的收藏	 Subtitle on banner when player picks up an artifact *DEMO*
+popup_died	重新组装	
+popup_died_lost_all_text	你被拆成了废铁，收集的资源全都丢了。	
+popup_died_lost_some_text	你被拆成了废铁，丢失了一部分收集的资源。	
+popup_died_lost_none_text	你被拆成了废铁，但没有丢失任何资源。	
+popup_died_end_text	\n你将在镇上重新组装。	Death popup end text appended to the variants above
+popup_died_checkpoint_title	再试一次！	
+popup_died_checkpoint_text	你将在上一个检查点重新组装。	
+popup_inventory_discard_title	丢弃	
+popup_inventory_discard_text	要丢弃 %1% x %2% 吗？\n\n丢弃的资源将永远失去。	
+popup_inventory_discard_give_money_text	要丢弃 %1%x %2% 吗？\n\n丢弃这些资源可获得 $%3%{image money_small}（总值 $%4%{image money_small}）。	
+popup_inventory_discard_give_health_text	要丢弃 %1%x %2% 吗？\n\n丢弃这些资源可恢复 %3% 点生命值。	
+popup_inventory_discard_give_money_and_health_text	要丢弃 %1%x %2% 吗？\n\n丢弃这些资源可获得 $%3%{image money_small}（总值 $%4%{image money_small}），并恢复 %5% 点生命值。	
+popup_find_map_title	地图	
+popup_find_map_text	按{indicator menu_pause}即可打开世界地图。	 New note: Removed second sentence about switching tabs.
+popup_press_input_title_gamepad	指定按键	
+popup_press_input_title_keyboard	指定按键	
+popup_press_input_text_gamepad	按下任意按键，将其指定给此操作。\n\n按{indicator menu_pause}取消。	
+popup_press_input_text_keyboard	按下任意键，将其指定给此操作。\n\n按{indicator menu_pause}取消。	
+popup_wrong_input_type_title	输入类型错误	
+popup_wrong_input_type_text	手柄与键盘/鼠标的按键不能互相指定。	
+popup_error_mouse_left_title	按键已被保留	
+popup_error_mouse_left_text	无法指定鼠标左键。	
+popup_tools_screen_buy_upgrade_title	购买升级	 
+popup_tools_screen_buy_upgrade_text	要花费 $%2%{image money_small} 购买%1%吗？	
+popup_tools_screen_enable_cog_title	启用齿轮改装件	
+popup_tools_screen_enable_cog_text	这个齿轮改装件会让你的任务更难——但也许更好玩！\n\n确定要启用吗？	
+popup_difficulty_title	选择难度	
+popup_difficulty_newgame_text	你想接受多大的挑战？\n随时都可以更改此设置。	 Text when setting difficulty before a new game.
+popup_difficulty_change_text	你想接受多大的挑战？\n当前难度：%1%	 Text when changing difficulty in game. %1% is the name of the current difficulty.
+main_menu_start	开始游戏	
+main_menu_options	选项	
+main_menu_extras	附加内容	
+main_menu_exit	退出	
+menu_profile_slot_empty_header	新游戏	
+menu_profile_slot_empty_details	开始新的冒险	
+menu_profile_header	游戏	
+menu_profile_header_corrupt	已损坏	
+menu_profile_corrupt_desc	无法读取	
+popup_info_profile_corrupt_title	存档已损坏	
+popup_info_profile_corrupt_text	无法读取此存档。	
+menu_profile_delete	删除存档	
+menu_profile_continue	继续游戏	
+menu_profile_start	开始游戏	
+menu_profile_money	$%1% {image money_profile}	No translation needed
+menu_profile_cogs	%1% {image cogs_profile}	No translation needed
+menu_profile_artifacts	%1% / %2% {image artifacts_profile}	No translation needed
+menu_profile_secrets_header	秘密	 Header to a percentage of how many secrets have been found in the game.
+menu_credits	制作人员	
+menu_contact	联系我们	 Information on how to contact us
+popup_confirm_erase_profile_title	删除存档？	
+popup_confirm_erase_profile_text	删除此存档后，它将永远消失在幽暗的深处……确定吗？	
+menu_gamepad_info	用游戏手柄玩最带劲，快抓起一个，挖、挖、挖！	Text displayed at startup when informing player of gamepad
+menu_epilepsy_info_header	警告：光敏感/癫痫发作	
+menu_epilepsy_info_text	本游戏包含可能诱发癫痫发作的画面。\n\n为尽量降低风险，请参阅「选项」菜单中的「关闭闪烁」。	
+menu_xp_level	等级 %1%	Value is the current character level
+menu_xp_tonext	距下一级：%1% 经验值	Value is the amount of experience you need for the next level
+xp_bar_level_up	升级！	
+ui_status_label_hits	{image hits} x %1%	For indicating the number of hits it takes to destroy a tile. Does not need translation.
+ui_status_inventory_full	空间不足	
+menu_statusui_currency_cogs	{format header_drop}%1%	The text format should be added in the flash and removed from here
+menu_statusui_currency_money	{format header_drop}$%1%	The text format should be added in the flash and removed from here
+menu_statusui_currency_cogs_presentation	{format currency_presentation}+%1%	The text format should be added in the flash and removed from here
+menu_statusui_currency_money_presentation	{format currency_presentation}+$%1%	The text format should be added in the flash and removed from here
+menu_statusui_currency_cogs_presentation_negative	{format currency_presentation_negative}-%1%	The text format should be added in the flash and removed from here
+menu_statusui_currency_money_presentation_negative	{format currency_presentation_negative}-$%1%	The text format should be added in the flash and removed from here
+menu_currency_money	$%1% {image money}	
+menu_currency_money_small	$%1%{image money_small}	
+menu_sell_resources_stack	x %1%	
+menu_sell_resources_bonus	加成：%1%%%	Only translate "Bonus:"
+menu_sell_resources_value	售价：	
+menu_contact_top_header	来聊聊吧！	 Header for contact menu
+menu_contact_text	欢迎来到蒸汽世界！多亏了你——以及像你一样的人——我们图像与形态工作室的全体同仁才能每天开心上班。有什么想聊的，尽管给我们来信。我们很少离线，很快就会回复你。	 Main body text of contact menu
+menu_contact_signature	——布里安，首席执行官	 Displayed directly below main body text in contacts menu (Do not translate)
+menu_twitter_text	推特：@imageform	 Our twitter handle (Do not translate)
+menu_facebook_text	脸书：图像与形态工作室	 Our facebook page (Do not translate)
+menu_youtube_text	油管：youtube.com/c/imageform	 Our Youtube page (Do not translate)
+menu_website_text	网站：www.imageform.se	 Our website (Translate only first word if needed: 'Website')
+menu_email_text	邮箱：info@imageform.se	 Our e-mail (Translate only first word if needed: 'Email')
+menu_ranking_header	排行	
+menu_ranking_playtime	用时	
+menu_ranking_deaths	死亡	
+menu_ranking_networth	财富	
+menu_ranking_secrets	秘密	
+menu_ranking_close	关闭	
+menu_map_header	地图	
+menu_map_secrets	%1%\n秘密：%2%%%	
+menu_map_no_secrets	%1%	
+menu_map_legend_player	多萝西	
+menu_map_legend_door	门	
+menu_map_legend_tube	管道	
+menu_map_legend_cave	洞穴	
+menu_map_legend_cave_done	已完成洞穴	
+menu_map_legend_quest	任务	
+menu_teleport_prompt	前往	
+menu_quest_sequence_done_prompt	继续	
+menu_quick_hub_teleport	返回（埃尔马奇诺）	
+menu_quick_return_teleport	上次位置	
+menu_map_zoom	切换缩放	
+tube_teleporter_yarrow_2_tumblers_01	闪光树林	 Transport tube located near a lot of luminescent lights right before the first tumblers
+tube_teleporter_yarrow_2_tumblers_02	酸沼之上	 Transport tube located right before the first acid pools
+tube_teleporter_yarrow_2_lock_01	酸沼之下	 Transport tube right before Leaky Lodge
+tube_teleporter_yarrow_2_spitters	蘑菇池塘	 Transport tube below the spitters and above the flies
+tube_teleporter_yarrow_2_bats	蚊子雷区	 Transport tube surrounded by acid flies
+tube_firetemple_teleporter_01	入口竖井	 Transport tube in the fire temple entrance shaft
+tube_firetemple_teleporter_02	传送带迷宫	 Transport tube near the first conveyors
+tube_firetemple_teleporter_03	熔岩滴落地带	 Transport tube near the first lava drippers and bats
+tube_firetemple_teleporter_04	魔像祭坛	 Transport tube in a large open area, near a brazier
+tube_firetemple_teleporter_05	神殿深处	 Transport tube near large gate and lever
+tube_firetemple_teleporter_06	悬空熔岩花园	 ransport tube in a section with a lot of small lava pools
+tube_firetemple_teleporter_09	熔岩大河	 Transport tube in the middle of the large lava river in lower fire temple
+tube_firetemple_teleporter_08	军械库入口	"Transport tube near the """"sun armory"""" cave and all the temple priests"""
+tube_firetemple_teleporter_07	地下室入口	 Transport tube at the start of the bottom section of the fire temple
+tube_firetemple_teleporter_10	内殿	 Transport tube at the very end of the fire temple, near the generator
+tube_archaea_teleporter_01	红岩通道	 Transport tube located at the top of archaea
+tube_archaea_teleporter_02	仙人掌种植园	 Transport tube in early archaea, near east desert entrance
+tube_archaea_teleporter_03	高墙之上	 Transport tube located above the shiner wall
+tube_archaea_teleporter_04	高墙之下	 Transport tube located below the shiner wall
+tube_archaea_teleporter_05	下层采矿前哨	 Transport tube near some mining equipment in lower archaea
+tube_archaea_teleporter_06	矿井底部	 Transport tube at the bottom of archaea, near the vectron entrance
+tube_eastdesert_teleporter_01	神殿入口	 Transport tube in desert near entrance to temple of the destroyer
+tube_thehub_teleporter_01	绿洲	 Transport tube in the shiner hub
+tube_elmachino_teleporter_01	埃尔马奇诺	 Transport tube in the center of el machino
+tube_templeofguidance_teleporter_01	神殿下层竖井	 Transport tube right before the entrance shaft to temple of guidance 2
+tube_temple_of_guidance2_teleporter	神殿蓄水池	 Transport tube at the bottom of temple of guidance 2, near the water pool
+menu_upgrades_header_cogs	齿轮改装件	
+menu_upgrades_header_upgrades	升级	
+menu_upgrades_minor_prompt_insertcogs	插入齿轮	
+menu_upgrades_minor_prompt_removecogs	取出齿轮	
+menu_upgrades_price	$%1%{image money_up}	
+menu_upgrades_level	需要等级 %1%	
+menu_upgrades_maxed	已满级	
+menu_upgrades_tooltier	第 %1% 阶 %2%	
+menu_upgrades_switch_to_cogs	切换到齿轮改装件	
+menu_upgrades_switch_to_upgrade	切换到升级	
+menu_upgrades_buy_upgrade	购买升级	
+menu_upgrades_cogs_slot	安装改装件	
+menu_upgrades_cogs_unslot	卸下改装件	
+menu_upgrades_lockedupgrade	（不可用）	
+menu_upgrades_desc_minor_upper_needlevel	{format upgrade_locked}- 需要第 %1% 阶 %2% -{format reset}	
+menu_upgrades_desc_minor_upper_needworkbench	{format upgrade_locked}- 前往工作台安装 -{format reset}	
+menu_upgrades_desc_minor_upper_needcog	{format upgrade_locked}- 需要 {image cogs_small} 升级齿轮 -{format reset}	
+menu_upgrades_desc_minor_upper_needcogs	{format upgrade_locked}- 需要 %1% {image cogs_small} 升级齿轮 -{format reset}	
+menu_upgrades_desc_minor_upper_havecog	- 可用 1 {image cogs_small} -	
+menu_upgrades_desc_minor_upper_havecogs	- 可用 %1% {image cogs_small} -	
+menu_upgrades_desc_minor_upper_nocogs	- 免费安装 -	
+menu_upgrades_desc_minor_upper_cogged_needworkbench	{format upgrade_locked}- 前往工作台卸下 -{format reset}	
+menu_upgrades_desc_minor_upper_cogged	- 已安装 -	
+menu_upgrades_desc_minor_header_needblueprint	？？？	
+menu_upgrades_desc_minor_upper_needblueprint	{format upgrade_locked}- 需要蓝图 -{format reset}	
+menu_upgrades_desc_minor_needblueprint	这个齿轮改装件需要蓝图才能使用。	
+menu_upgrades_desc_major_upper_needlevel	{format upgrade_locked}- 等级 %1% 解锁下一项升级 -{format reset}	
+menu_upgrades_desc_major_upper_cantafford	{format upgrade_locked}- 升级售价 $%1%{image money_small} -{format reset}	
+menu_upgrades_desc_major_upper_price	- 升级售价 $%1%{image money_small} -	
+menu_upgrades_desc_major_upper_needworkbench	{format upgrade_locked}- 前往工作台花 $%1%{image money_small} 升级 -{format reset}	
+menu_upgrades_desc_major_upper_needlevel_us	{format upgrade_locked}- 等级 %1% 解锁 -{format reset}	
+menu_upgrades_desc_major_upper_cantafford_us	{format upgrade_locked}- 售价 $%1%{image money_small} -{format reset}	
+menu_upgrades_desc_major_upper_price_us	- 售价 $%1%{image money_small} -	
+menu_upgrades_desc_major_upper_max	这件工具已升至最高等级。	
+menu_upgrades_desc_major_upper_cantupgrade	这件工具无法升级。	
+menu_upgrades_desc_major_header_unavailable	？？？	
+menu_upgrades_desc_major_upper_unavailable	{format upgrade_locked}- 暂不可用 -{format reset}	
+menu_upgrades_desc_major_unavailable	你还没有发现这项升级。	
+menu_upgrades_desc_major_upper_tier	- 第 %1% 阶 %2% -	
+menu_upgrades_desc_unlock_cog	齿轮改装件：%1%	
+menu_upgrades_desc_unlock_cog_header	解锁齿轮改装件：	*NEW*
+menu_collectibles_header	神器	
+menu_collectibles_empty	暂无神器	
+menu_collectibles_empty_header	暂无神器	
+menu_collectibles_empty_text	你还没有发现任何神器。一旦发现，它们就会显示在这里。	
+menu_collectibles_totalcollect_text	已收集	
+menu_collectibles_totalcollect	%1%/%2%	
+menu_inventory_header	资源	
+menu_inventory_slot_value	$%1%{image money_small}	
+menu_inventory_totalvalue	$%1%	
+menu_inventory_totalvalue_text	总价值：	
+menu_inventory_discard_prompt	丢弃	
+menu_inventory_infobox_header	%1% x %2%	
+menu_inventory_infobox_header_empty	空背包格	
+menu_inventory_infobox_header_money	$%1%{image money}	
+menu_inventory_infobox_text_empty	这个背包格最多可放四块同种矿石，或一颗珍贵宝石。	
+menu_system_header	系统	
+menu_system_selfdestruct	自毁	
+menu_system_selfdestruct_desc	启动自毁程序，在镇上重新组装。	
+menu_system_selfdestruct_checkpoint	自毁	
+menu_system_selfdestruct_checkpoint_desc	启动自毁程序，回到上一个检查点。	
+menu_system_town_portal	{image town_portal} 宽恕传送门 {image town_portal}	
+menu_system_town_portal_desc	使用「宽恕传送门」齿轮改装件传送回镇上。	
+menu_system_difficulty	难度	
+menu_system_difficulty_desc	更改难度。	
+menu_system_options	选项	
+menu_system_options_desc	更改设置、操作、语言等。	
+menu_system_exit	退出	
+menu_system_exit_desc	退出到主菜单。未保存的进度将会丢失。	
+popup_exittomenu_title	退出	
+popup_exittomenu_text	未保存的进度将会丢失。确定要返回主菜单吗？\n距上次保存：%1% 分 %2% 秒	
+popup_selfdestruct_title	自毁	
+popup_selfdestruct_text	你携带的资源可能会丢失，你将在镇上重新组装。确定要自毁吗？	 Changed inventory->resources for consistency
+popup_selfdestruct_checkpoint_text	你将回到上一个检查点。确定要自毁吗？	
+popup_town_portal_title	传送	
+popup_town_portal_text	要传送到镇上吗？	
+popup_town_portal_disabled_title	传送门已禁用	
+popup_town_portal_disabled_text	这里无法使用宽恕传送门。你必须站在坚实的地面上，远离敌人，且不在洞穴内。	
+menu_options	选项	
+menu_options_changing_language	正在切换语言……	 Title header in the popup that appears when you change the current language.
+menu_options_pleasewait	请稍候……	
+menu_options_reset	重置所有设置	
+menu_options_category_game	游戏	
+menu_options_category_game_desc	修改游戏选项。	
+menu_options_category_video	视频	
+menu_options_category_video_desc	修改视频选项。	
+menu_options_category_video2	更多视频	
+menu_options_category_video2_desc	修改其他视频选项。	
+menu_options_category_sound	声音	
+menu_options_category_sound_desc	修改声音选项。	
+menu_options_category_language	语言	
+menu_options_category_language_desc	更改语言。	
+menu_options_category_input	操作	
+menu_options_category_input_desc	修改操作设置。	
+menu_options_category_back	返回	
+menu_options_category_back_desc	返回上一级菜单。	
+menu_options_sound_music	音乐音量	
+menu_options_sound_sound	音效音量	
+menu_options_rumble	震动	Rumble/vibration feature for gamepads
+menu_options_rumble_desc	调整震动强度。拖到最左侧即可关闭震动。	
+menu_options_disable_flashing	关闭闪烁	
+menu_options_disable_flashing_desc	关闭部分闪烁灯光。勾选此框后重新载入游戏即可生效。	"*new* changed ""flashing effects"" to ""flashing lights"""
+menu_options_skip_intro	跳过信息与开场画面	
+menu_options_skip_intro_desc	跳过主菜单之前的信息与开场画面。	
+menu_options_lost_focus_pause	失去焦点时暂停	
+menu_options_lost_focus_pause_desc	游戏窗口失去焦点时自动暂停。	
+menu_options_sound_music_desc	调整音乐音量。	
+menu_options_sound_sound_desc	调整音效音量。	
+menu_options_fullscreen	全屏	
+menu_options_fullscreen_desc	在全屏与窗口模式之间切换。	Computer monitor.
+menu_options_vsync	垂直同步	
+menu_options_vsync_desc	启用垂直同步。可减少画面撕裂和耗电，但可能增加输入延迟。	
+menu_options_enable_ao	环境光遮蔽	
+menu_options_enable_ao_desc	启用环境光遮蔽，让物体带有阴影感。性能开销较高。	
+menu_options_enable_bloom	泛光	
+menu_options_enable_bloom_desc	启用泛光效果。性能开销中等。	
+menu_options_gamma	亮度	
+menu_options_gamma_desc	调整亮度（伽马值）。	
+menu_options_res_scale	分辨率缩放	
+menu_options_res_scale_desc	调整游戏世界的分辨率缩放。调低此设置可提高性能。	
+menu_options_safe_area_resize	过扫描调整	HD
+menu_options_safe_area_resize_desc	调整界面大小，使其适应屏幕显示区域。	HD
+menu_options_screen_custom_scale	暂停界面缩放	HD
+menu_options_screen_custom_scale_desc	调整暂停界面的大小。	HD
+menu_options_blackbars	超宽屏黑边	HD
+menu_options_blackbars_desc	在超宽屏模式下，于画面两侧显示黑边，而非缩减上下可见区域。	HD
+menu_options_hiqualitylight	高质量光照纹理	HD 
+menu_options_hiqualitylight_desc	使用 16 位光照纹理，减少光照色带。会略微降低性能。	HD 
+menu_options_set_input	设置	
+menu_options_clear_input	清除	
+menu_options_reset_all_inputs	重置操作	
+menu_options_input_move_up	向上看/爬梯子	
+menu_options_input_move_up_desc	向上看并沿梯子向上爬。	
+menu_options_input_move_down	向下看/爬梯子	
+menu_options_input_move_down_desc	向下看并沿梯子向下爬。	
+menu_options_input_move_left	向左移动	
+menu_options_input_move_left_desc	向左走。	
+menu_options_input_move_right	向右移动	
+menu_options_input_move_right_desc	向右走。	
+menu_options_input_jump	跳跃	
+menu_options_input_jump_desc	跳跃！按住可跳得更高。	
+menu_options_input_run	奔跑	
+menu_options_input_run_desc	按住可跑得更快。需要先升级。	
+menu_options_input_interact	互动	
+menu_options_input_interact_desc	与附近的特定物品和人物互动。	
+menu_options_input_talk_to_buddy	与同伴交谈	
+menu_options_input_talk_to_buddy_desc	在特定情况下与你的同伴交谈。	
+menu_options_input_skip	跳过	
+menu_options_input_skip_desc	连按两次可跳过对话和特定场景，例如出售矿石时。	
+menu_options_input_tool_pickaxe	使用鹤嘴锄	
+menu_options_input_tool_pickaxe_desc	使用鹤嘴锄。	
+menu_options_input_tool_pressurebomb	使用压力炸弹	
+menu_options_input_tool_pressurebomb_desc	使用压力炸弹。	
+menu_options_input_tool_jackhammer	使用风钻	
+menu_options_input_tool_jackhammer_desc	按住以使用风钻。	
+menu_options_input_tool_hookshot	使用抓钩	
+menu_options_input_tool_hookshot_desc	使用抓钩。	
+menu_options_reset_text	要恢复默认设置吗？	
+menu_options_reset_title	重置设置	
+menu_options_reset_controls_text	要将操作设置恢复为默认吗？	
+menu_options_reset_controls_title	重置操作	 
+collectible_amulet	巴尔·阿达利-迪拉护身符	"Pun on Boom boxx song ""Balla da li"""
+collectible_amulet_desc	显然比幸运四叶草或兔子脚更灵验。那双眼睛正诡异地发光，它也开始有点发热了。它体内是不是隐约传出了吟唱声？	
+collectible_amulet_flavor	“沙啦啦啦啦。”	https://www.youtube.com/watch?v=iVC6nlhU4-E Phrase from song
+collectible_cereal	一碗麦片	
+collectible_cereal_desc	曾是一天中最重要的一餐。如今，却是一个失落世界留下的干燥遗骸。	Pun on Jurassic Park 2 - The lost world
+collectible_cereal_flavor	“历史会善待我，因为我打算把它吃掉。”	"Pun on Winston Churchill quote ""History will be kind to me for I intend to write it."""
+collectible_dead_rat	褐家鼠	Latin for a rat type
+collectible_dead_rat_desc	与人类住得这么近，简直像人类的表亲。它们学习能力惊人，有一只甚至当选了挪威首相。	
+collectible_dead_rat_flavor	“既然吃什么就像什么，那我只想吃好东西。”	
+collectible_fertilizer	肥料	
+collectible_fertilizer_desc	不知哪只血肉之躯享用了怎样一顿全套大餐，才留下这堆宝贝。散发着辛辣香草的气味，也许来自普罗旺斯。	It's poop.
+collectible_fertilizer_flavor	“出来混，总是要拉的。”	Bowel movements.
+collectible_scented_candle	香薰蜡烛	
+collectible_scented_candle_desc	山羊头骨造型十分抢眼。散发着恐惧、迫在眉睫的毁灭，以及……嗅嗅……这是香草味？	http://www.ucl.ac.uk/archaeology/boneview/Interactive%20Components/Mammalian%20Skeleton/Elements/Skull/oviscapralateral.html
+collectible_scented_candle_flavor	“毁灭的冲动也是一种创造的冲动。”	
+collectible_wrapped_gift	薛定谔的啥？	Pun on Schrödinger's cat https://en.wikipedia.org/wiki/Schr%C3%B6dinger%27s_cat
+collectible_wrapped_gift_desc	哦啦啦！这个包装整齐的盒子里可能什么都有。也许是个玩偶、一个足球，或者空无一物，只是空间结构中的某种形状与变化。	
+collectible_wrapped_gift_flavor	“盒子里装的是什么？”	
+collectible_holy_toast	神迹吐司	"Pun on Expression ""Holy... and then anything"" Like Holy Moly!"
+collectible_holy_toast_desc	你知道宇宙有时如何借着最平常的物品，向我们传递微妙的讯息吗？这东西可不是。	
+collectible_holy_toast_flavor	“准备好‘焙’感‘酸’喜了吗？别‘圈’我，让我‘馒’静一下。”	Pun on all things bread = BREADy, SOUR = sour dough, DONUT, LOAF = loaf of bread
+collectible_lime_snowman	青柠雪人	
+collectible_lime_snowman_desc	我梦见一个青柠色的圣——诞——节……	Spoof on song White Christmas
+collectible_lime_snowman_flavor	“像清晨的鸡尾酒一样鲜爽，绿油油，干净净。”	
+collectible_inflatable_friend	充气朋友	
+collectible_inflatable_friend_desc	孤独，就是抱抱派对上只有你一个人。	
+collectible_inflatable_friend_flavor	“当我拨通电话，没人在家。”	Lyrics from Celine Dion song All by myself
+collectible_book_groda	格罗达博士童书	Groda = Frog in Swedish
+collectible_book_groda_desc	啊，老伙计格罗达博士！总能用寓教于乐的视角看待人生疾苦。	
+collectible_book_groda_flavor	“把烦恼‘蛙’掉，健健康康呱呱叫。”	Frogret is a frog pun on word forget.
+collectible_birdie_seeds	小鸟香香籽	"From Peter Sellers movie ""The Party"""
+collectible_birdie_seeds_desc	它因把每次喂食都变成派对而闻名。有了这等稀罕美味，彼得·塞勒斯也得听卖家的。	Peter Sellers
+collectible_birdie_seeds_flavor	“一鸟在手一文不值，除非有人愿意掏钱买。”	Pun on old adverb A bird in the hand is worth two in the bush = what you got is more worth than what you don't have
+collectible_straw_doll	针灸草人	Woodoo Doll
+collectible_straw_doll_desc	手艺真不赖！那斑斑驳驳的红漆，简直让它活了起来。	
+collectible_straw_doll_flavor	“做手工对身心健康大有好处。”	
+collectible_glowing_goo	发光黏液	
+collectible_glowing_goo_desc	这东西黏糊糊的，一看就不属于这个世界，所以无论多想把它塞进嘴里，都请忍住。	
+collectible_glowing_goo_flavor	“史蒂夫，别吃！”	Web series.
+collectible_lost_penguin	失踪挚爱照片	 Just a lost lonely penguin that has a photo of his missing loved one. Name shortened from last iteration
+collectible_lost_penguin_desc	当你迷了路，爱人又远在天边，想高兴得跳起来翩翩起舞也难。	
+collectible_lost_penguin_flavor	“企鹅的爱，至死不渝。”	True nature fact
+collectible_old_invitations	未拆旧请柬	
+collectible_old_invitations_desc	希望与梦想；被构想，被记录，最后在遗忘的怀抱中腐朽。	
+collectible_old_invitations_flavor	“让它将你拥抱。”	
+collectible_sacred_documentation	神圣文献	
+collectible_sacred_documentation_desc	这些活动影像，奠定了后世数代流行文化的未来。	"Celebration of the old hit tv series ""Dallas"""
+collectible_sacred_documentation_flavor	“人生最离奇的剧情，洗个澡都能解决。”	Character Bobby Ewing, dead since last season, appears in the shower = last season was just a dream.
+collectible_chainsaw	哈喽猫咪电锯	Spoof on popular brand Hello Kitty, Katze = Cat in german
+collectible_chainsaw_desc	超人气品牌，德州风配饰系列众多产品之一。	
+collectible_chainsaw_flavor	“去解开别人的心链吧。”	
+collectible_toy_rocket	玩具火箭	
+collectible_toy_rocket_desc	和一个哈克贝利式的好友，沿着月亮河一路漂流。	Song reference: Moon River by Henry Mancini
+collectible_toy_rocket_flavor	“谁知道下一个弯道后有什么在等着？”	
+collectible_monster_plushy	怪脸毛绒玩具	Chtuhlu reference
+collectible_monster_plushy_desc	陪小朋友睡觉的毛绒玩具。嗯，这条窒息危险警告似乎是用苏美尔语、古埃及语、阿卡德语和一大堆其他古语言写的。	A referense to Chtuhlu,HP Lovecrafts mythical creation
+collectible_monster_plushy_flavor	“在拉莱耶的宅邸中，死去的克苏鲁候汝入梦。”	In his house at R'lyeh dead Cthulhu waits dreaming = translation from Lovecrafts fictional language
+collectible_shark_tooth	金厨鲨牙齿	Ginsu sharks lived around 80 million years ago.
+collectible_shark_tooth_desc	看着凶猛，刷着费劲。	
+collectible_shark_tooth_flavor	“牙医的钙化美梦。”	Calcium, like in teeth and bone
+collectible_rubber_chickens	一袋橡皮鸡	
+collectible_rubber_chickens_desc	袋子里响起咯、嘎、铛的刺耳合唱，用的是简单的三部和声。这场鸡飞狗跳似乎正站在十字路口。	Pun: Why did the chicken cross the road? Hence crossroads
+collectible_rubber_chickens_flavor	“在我听来，这就是禽诗。”	Pun on expression Like poetry to my ears.
+collectible_cake	蛋糕	Pun on the Cake from game Portal
+collectible_cake_desc	今日真理：世上没有什么比得上一块好蛋糕。	
+collectible_cake_flavor	“带上你的美好时光，也带上你的欢笑。”	Lyric from Celebration by kool and the gang
+collectible_banana_peels	封存香蕉皮	
+collectible_banana_peels_desc	有人居然把香蕉皮保存了下来？真是离谱得打滑。	Expression that's just bananas - that's just crazy
+collectible_banana_peels_flavor	“光阴似箭，果蝇也似箭——只要前面有香蕉。”	Pun: Fruit flies - they like bananas. If impossible to translate - make up something completely different :)
+collectible_theremin	特雷门琴	The musical instrument
+collectible_theremin_desc	电子音乐的未来就在这里！挥挥手，便能唤起一种阴森的感觉：仿佛有人掉进深井，正在某处求救。说起来，这玩意儿看上去也已经很久很久没人碰过了。	
+collectible_theremin_flavor	“不会让你的声音像歌剧明星。”	Its original selling text when it was modern!
+collectible_weird_stone	怪异石头	
+collectible_weird_stone_desc	这有趣的形状，会让你的思绪一会儿飘向内爆的星云，一会儿飘向吟唱的合唱团。	
+collectible_weird_stone_flavor	“唱不准音时，就怪星星吧。”	
+collectible_action_figure	忍者猫可动人偶	
+collectible_action_figure_desc	感受系列热潮，加入少年喵变忍者猫的呐喊：上吧忍者猫，上吧忍者猫——上！	"Tennage mutant ninja turtles spoof: Meow-Taunt = Mutant, then Vanilla Ice lyrics ""Go Ninja Go Ninja Go"" from song Ninja Rap"
+collectible_action_figure_flavor	“定于四月发售，爱普莉尔说的。”	April O'Neill character spoof from Turtles
+collectible_fossil	化石	
+collectible_fossil_desc	维克特隆释放的电力，对地底深处的生物和化石都产生了意想不到的影响。	See Vectron
+collectible_fossil_flavor	“考古学真是‘挖’人深省！是我笑点低，还是这些双关好笑得‘史’无前例……？”	Pun on pre-historical
+collectible_diary	《洞穴探险》日记	
+collectible_diary_desc	深钻专家布丽-安妮·西·吉·吉尔森的日志，她曾深入阿凯亚最黑暗的角落。日志提到，愿意把挖掘拓展到更深处的大胆志愿者人手不足。虽然全书配满了像是手指画的插图，笔调却有些忧郁愤懑。	See Archaea.
+collectible_diary_flavor	“当你深挖深渊时，深渊也在挖你。”	
+collectible_fifty	五十度陈词滥调	Pun on Book Fifty Shades of Gray
+collectible_fifty_desc	一个干巴巴的故事，满是扁平单调的灰质。	
+collectible_fifty_flavor	“‘你为什么不喜欢这本书？’平淡轻声问，抬头望着那双水汪汪又呆滞的眼睛。‘因为我已经受够五十度了，平淡斯塔西娅。’”	"Pun of passage from the book: ""Why don't you like to be touched"" Ana whispered, staring up into soft grey eyes. ""Because I'm fifty shades of fucked-up, Anastasia"""
+collectible_wagon_wheel	马车轮	
+collectible_wagon_wheel_desc	许多小镇机器人顶着风雨，克服恐惧，一路向南。可他们那些到大城市追求财富与荣耀的梦想，大多未能实现，埋在了西部沙漠灼热的沙丘之下。	
+collectible_wagon_wheel_flavor	“开拓者的道路从来崎岖。”	
+collectible_black_box	火箭黑匣子	Like a plane's black box.
+collectible_black_box_desc	全国火箭爱好者网络——本质上就是个高智商万事通组织——但愿能从这些数据里获益。	
+collectible_black_box_flavor	“没错，机灵鬼，它是橙色的。”	"An aeroplane's ""black"" box is typically orange even though."
+collectible_red_cloth	一块红布	Nod to Character Rusty from Steamworld Dig
+collectible_red_cloth_desc	结实而织得紧密，一定是在某场激烈搏斗中扯破的。看着像典型的西部领巾。	Western, as in from The Wild West.
+collectible_red_cloth_flavor	“开拓者就像乌龟，只有伸出脖子，才能大步前进。”	
+collectible_cult_list	末日邪教待办清单	
+collectible_cult_list_desc	寻找司掌毁灭的神明——已完成\n解释邪教组织架构图——已完成\n替换被汽化的委员会成员——已完成\n听取实体的要求——已完成\n砍掉旧雕像的头——已完成\n买牛奶——？\n建立朝圣之旅——已完成\n为世界末日做准备——进行中	
+collectible_cult_list_flavor	“我听见，仿佛雷霆的轰鸣。”	First line of lyrics from Johnny Cash's song The Man comes around. Also in the bible.
+collectible_amiigo	阿米狗手办	Pun on Amiibo, line of Nintendo toys
+collectible_amiigo_desc	只有神殿祭司中备受尊崇的人，才让古代工匠和神圣雕塑家以自己的容貌为原型。这个，呃……威风凛凛的可动人偶，想必确实代表了一位真正受人崇拜的至高存在。	
+collectible_amiigo_flavor	“警告：窒息危险——手办内含一股极度自命不凡的气息。”	
+collectible_stone_tablet	火焰符印	
+collectible_stone_tablet_desc	这块古老石板上的象形文字表明，神殿最初的创立者是一个人类火焰教团。真是火热的一群家伙！	
+collectible_stone_tablet_flavor	“没有神殿，就没有家园。”	
+collectible_orchid	辉光兰花	
+collectible_orchid_desc	亚罗的植物不断吸收破损管道里渗出的受污染污水，因此发生了变异。一些夜行生物很难适应这种紊乱的昼夜节律。	See Yarrow
+collectible_orchid_flavor	“刚开始‘碳十四约会’时，送它最合适。”	carbon dating pun= determin how old things are
+collectible_manual	宜克雷产品说明书	Pun on swedish brand IKEA
+collectible_manual_desc	这款自己动手组装的装置，曾是强化采矿设备的必备品。装置上印的名字，听着不是毫无意义的胡言乱语，就是来自某个寒冷北方王国的咒语。	You never seem to get all the parts you need.
+collectible_manual_flavor	“三十天退货政策不含免费运费，但附赠一抹免费冷笑。”	
+collectible_pills	黄色药丸	
+collectible_pills_desc	又黄又小，药丸就该长这样。手写处方上只写着：‘大夫护士’——还画了个竖起的大拇指。	Doktor Schwester - A pun because it would be like saying Doctor Nurse.
+collectible_pills_flavor	“正是大夫要的那味儿。”	
+collectible_painting	静物，希望犹存	
+collectible_painting_desc	你会说这幅画是创作灵感一瞬间处理过的情感，还是仅仅觉得它还不错？无论如何，没有艺术的世界，会是个苍白又可悲的住处。	
+collectible_painting_flavor	“地球没了艺术，不就剩个球吗。”	
+collectible_six_pack	六罐装月亮汁	Moon Juice is like moon shine homemade booze but we can't say it's that.
+collectible_six_pack_desc	闪光石的湿（！）梦。有两件事错不了：他们为它神魂颠倒，没了它也会疯得七扭八歪。没错没错，错不了！	caddywompus = crazy
+collectible_six_pack_flavor	“比它看起来的那种东西强多了。”	It looks like alcohol but we can't say that it's alcohol.
+collectible_building_plans	被否决的建筑图纸	*DEMO*
+collectible_building_plans_desc	否决这方案的人显然很有创意。不过话说回来，你更想要哪个：（甲）一栋建在断层带上、会在你最没防备时把你的梦想压碎的房子；还是（乙）一只相当漂亮的折纸鸵鸟？	
+collectible_building_plans_flavor	“无楼，无泪——埃尔马奇诺测绘办公室敬上。”	Spoof on No Woman No Cry (Bob Marley song)
+collectible_dumbells	罗西的哑铃	Dumbbells = weight for training
+collectible_dumbells_desc	这对磨旧的哑铃上，萦绕着肌肉酸痛的气息，以及少挨几句唠叨的希望。	
+collectible_dumbells_flavor	“没啥‘螺’嗦的，干就完了！”	Nuttin' = Reference to nut, as in nuts and bolts.
+collectible_completion_proof	通关证明	
+collectible_completion_proof_desc	对此造成的不便，我们深表歉意。	
+collectible_completion_proof_flavor	“正如美好的老瑞典话所说：挖起来，才痛快！”	
+message_pre	>	
+message_post	_	
+message_trespasser_text_1	SURGE BOOT: INITIATING THREAT ANALYSIS\n\nDIRECTIVE A, B, COMPILED.  #8F000025.28C40A8\nVCT_SYSTEM_OFFLINE\nAX=000A DIRECTIVE A: BLUE SAVIOR, FAIL LEVEL: CRITICAL BX=7FFF SP=000007C4\nCX=0000 PRE-LOAD DIRECTIVE B: MOON ESCAPE DX=7FFF IP=0800F108\nEX=6060 FX=7FFF XP=080FFFAA\nBACK-UP COMPLETED\nSPACE CAPSULE: SECURE\n\n\nERROR RESULT:	 Error message. Translate only actual words. Keep approximate length between \n.
+message_trespasser_text_2	ANOMALY DETECTED	Part of the error message. Translate.
+message_final_text	DISASTER PROTOCOL\nDIRECTIVE A: BLUE SAVIOR\nINITIATED	 Part of the error message. Translate. Preserve \n. Keep approximate length between \n.
+message_hell_bedrock_01	TEST RESULT:\nTEST SUBJECT PRESSED 3 BUTTONS\nTEST SUBJECT EXPECTS A...REWARD...?\n\nREWARD INITIATED:\n......o..o..o......\n......I..I..I......\n....(VVVVVVVVV)....\n....l--.--.--.l....\n....l.--.--.--l....\n....l_________l....\n...................\n\nOBSERVATION:\nTEST SUBJECT ENJOYED THE REWARD\n\nEXPECTATION: \nCONTINUED MINIMAL SIGNS OF INTELLIGENCE\n	
+message_hell_bedrock_02	TEST SUBJECT INITIATED ESCAPE\n\nTEST SESSION: STOPPED\n\n\nDEACTIVATE TEST CHAMBER\n\nALSO: HIDE THE CAKE	
+language_english	English	Do not translate
+language_spanish	Español	Do not translate
+language_portuguese	Português	Do not translate
+language_italian	Italiano	Do not translate
+language_german	Deutsch	Do not translate
+language_french	Français	Do not translate
+language_russian	Русский	Do not translate
+language_japanese	Japanese	Do not translate
+language_chinese	中文	Do not translate

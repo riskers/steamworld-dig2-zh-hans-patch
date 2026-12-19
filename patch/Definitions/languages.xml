@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageDefinitions>
+<!-- File names should be standardized naming as in code language detection (en, es, pt, de, fr, ...)
+-->
+	<Language>
+		<File>en</File>
+		<LocalizedNameId>language_english</LocalizedNameId>
+		<LocalizedDescriptionId>menu_options_category_language_desc</LocalizedDescriptionId>
+	</Language>
+	<Language>
+		<File>de</File>
+		<LocalizedNameId>language_german</LocalizedNameId>
+		<LocalizedDescriptionId>menu_options_category_language_desc</LocalizedDescriptionId>
+	</Language>
+	<Language>
+		<File>es</File>
+		<LocalizedNameId>language_spanish</LocalizedNameId>
+		<LocalizedDescriptionId>menu_options_category_language_desc</LocalizedDescriptionId>
+	</Language>
+	<Language>
+		<File>fr</File>
+		<LocalizedNameId>language_french</LocalizedNameId>
+		<LocalizedDescriptionId>menu_options_category_language_desc</LocalizedDescriptionId>
+	</Language>
+	<Language>
+		<File>it</File>
+		<LocalizedNameId>language_italian</LocalizedNameId>
+		<LocalizedDescriptionId>menu_options_category_language_desc</LocalizedDescriptionId>
+	</Language>
+	<Language>
+		<File>ru</File>
+		<LocalizedNameId>language_russian</LocalizedNameId>
+		<LocalizedDescriptionId>menu_options_category_language_desc</LocalizedDescriptionId>
+	</Language>
+	<Language>
+		<File>zh-Hans</File>
+		<LocalizedNameId>language_chinese</LocalizedNameId>
+		<LocalizedDescriptionId>menu_options_category_language_desc</LocalizedDescriptionId>
+	</Language>
+
+</LanguageDefinitions>
