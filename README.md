@@ -13,6 +13,10 @@
 |:---:|:---:|
 | ![主菜单](screenshots/menu.png) | ![存档界面](screenshots/save.png) |
 
+通关结算（全流程通玩无缺字）：
+
+![通关结算](screenshots/end.png)
+
 游戏内对白（补丁内置的 CJK 位图字体渲染，无系统字体依赖）：
 
 ![游戏内对白](screenshots/dialogue.png)
